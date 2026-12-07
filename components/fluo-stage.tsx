@@ -12,6 +12,7 @@ const cssVar = (name: string, value: string) => ({ [name]: value }) as React.CSS
 const STEPS = [
   ["f-research", "Research"],
   ["f-position", "Positioning"],
+  ["f-brand", "Brand voice"],
   ["f-product", "Product demo"],
   ["f-model", "Business model"],
   ["f-launch", "Launch plan"],
@@ -93,7 +94,7 @@ export function FluoStage() {
           <Badge className="badge h-auto rounded-full border-0 bg-[var(--f-lime)] px-3.5 py-[7px] text-[13px] font-semibold text-[#10120e]">Semi-finalist</Badge>
           <p>Fluo is a money app for socially active college students. For the USC Marshall MS Marketing Case Competition, our team of five had <strong>two weeks</strong> to build its launch strategy: research, positioning, product, business model and go-to-market.</p>
           <p>We lost a lot of sleep, and complained about it in the group chat every night. We kept going anyway, and the plan made the semi-finals.</p>
-          <p><strong>My part:</strong> the business model, the roadmap and the launch recommendation, plus a working website demo of the product.</p>
+          <p><strong>My part:</strong> the business model, the roadmap and the launch recommendation, The Curator brand archetype and voice guide, plus a working website demo of the product.</p>
           <a className="link-out" href="https://fluo-usc-website.vercel.app" target="_blank" rel="noopener">Open the full website demo ↗</a>
           <ol className="steps" aria-label="Case study sections">
             {STEPS.map(([id, label]) => (
@@ -141,6 +142,25 @@ export function FluoStage() {
               </motion.span>
             </div>
             <p className="quote">For socially active students, Fluo is the only money companion that gives <em>responsible spending permissions</em>, so they can enjoy college now and still reach their goals.</p>
+          </div>
+
+          <div className="chapter" id="f-brand">
+            <h4>Meet the Curator. Good taste. Good numbers.</h4>
+            <p className="quote">The friend who always knows the spot, the version that&apos;s just as good for half the price, and <em>exactly what they can spend this weekend</em> without touching rent.</p>
+            <div className="road">
+              <div className="card"><small>Worth it, not cheap</small><b>Pays for quality</b><span>Won&apos;t overpay for it. Status comes from spending well, not spending more.</span></div>
+              <div className="card"><small>Knowing first</small><b>Finds the spot</b><span>Being the one who found the place is part of the fun, so Fluo gives them picks to share.</span></div>
+              <div className="card"><small>Calm confidence</small><b>Knows their number</b><span>Wants control without the math, and never wants to feel lectured about money.</span></div>
+            </div>
+            <div className="card voice">
+              <h5>How Fluo sounds</h5>
+              <div className="voice-row head"><span>Principle</span><span>Sounds like</span><span>Not like</span></div>
+              <div className="voice-row"><span>Confident, not loud</span><b>One number. Every Friday.</b><s>Take control of your finances today!!</s></div>
+              <div className="voice-row"><span>Specific, not generic</span><b>$86 is yours this weekend.</b><s>Manage your money better.</s></div>
+              <div className="voice-row"><span>Taste, not thrift</span><b>The good stuff, priced right.</b><s>Save money on everything!</s></div>
+              <div className="voice-row"><span>Calm about money</span><b>Rent is handled.</b><s>Never stress about money again!</s></div>
+            </div>
+            <p className="note">I built the archetype and voice guide from our survey and interviews, wrote the hero line, and wrote the two messages for A/B testing: <strong>Know your number. Know the spot.</strong> against <strong>Spend well. Get rewarded for it.</strong></p>
           </div>
 
           <div className="chapter" id="f-product">

@@ -61,7 +61,7 @@ export default function Airbnb() {
         </div>
       </section>
 
-      <div className="wrap next"><Link href="/channels"><span><small>Next project</small><b>Audience lab</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
+      <div className="wrap next"><Link href="/rekindle"><span><small>Next project</small><b>Rekindle launch</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
   );
 }

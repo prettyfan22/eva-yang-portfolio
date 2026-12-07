@@ -418,7 +418,7 @@
   @media (min-width: 681px) {
     .tile .art { height: calc((100cqw - clamp(16px, 2vw, 24px)) / 2 * .62); }
   }
-  /* laptops and up: three columns, with Fluo spanning two so eight projects fill a clean 3 × 3 grid */
+  /* laptops and up: three columns; Fluo, Nordstrom and Audience lab span two so twelve projects fill a clean 3 × 5 grid */
   @media (min-width: 921px) {
     .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: clamp(24px, 2.6vw, 36px); }
     .tile.wide { grid-column: span 2; }
@@ -511,6 +511,25 @@
   .art.lv-art { background: radial-gradient(circle at 70% 28%, rgba(217, 192, 138, .28), transparent 55%), radial-gradient(circle at 20% 85%, rgba(120, 72, 40, .4), transparent 55%), #17110c; }
   .tile .art.lv-art > img { max-height: 56%; }
   .art.earthmeal-art { background: radial-gradient(circle at 72% 28%, rgba(210, 180, 120, .26), transparent 55%), radial-gradient(circle at 18% 88%, rgba(110, 150, 80, .24), transparent 50%), #161410; }
+  /* covers without a logo file: the project name set in the display face */
+  .word-mark { display: grid; gap: 8px; justify-items: center; text-align: center; font: 400 clamp(44px, 5vw, 76px)/.9 var(--display); letter-spacing: .03em; color: #f4f2e8; }
+  .word-mark small { font: 500 14px/1 var(--font); letter-spacing: .14em; text-transform: uppercase; opacity: .7; }
+  .art.nordstrom-art { background: radial-gradient(circle at 72% 26%, rgba(240, 236, 228, .18), transparent 55%), radial-gradient(circle at 18% 88%, rgba(196, 160, 130, .22), transparent 50%), #121212; }
+  .art.ga-art { background: radial-gradient(circle at 72% 26%, rgba(249, 171, 0, .34), transparent 55%), radial-gradient(circle at 18% 88%, rgba(227, 116, 0, .26), transparent 50%), #14110c; }
+  .art.ga-art .word-mark { font-size: clamp(64px, 7vw, 110px); }
+  .art.goop-art { background: radial-gradient(circle at 70% 28%, rgba(232, 200, 186, .3), transparent 55%), radial-gradient(circle at 18% 88%, rgba(150, 170, 150, .2), transparent 50%), #15120f; }
+  .art.rekindle-art { background: radial-gradient(circle at 72% 28%, rgba(222, 140, 70, .34), transparent 55%), radial-gradient(circle at 18% 88%, rgba(120, 80, 45, .4), transparent 55%), #14100c; }
+
+  /* Fluo brand voice table */
+  .voice { display: grid; gap: 0; }
+  .voice-row { display: grid; grid-template-columns: 1fr 1.2fr 1.2fr; gap: 16px; padding-block: 12px; border-bottom: 1px solid rgba(242, 244, 236, .12); font-size: 14.5px; align-items: baseline; }
+  .voice-row:last-child { border-bottom: 0; padding-bottom: 0; }
+  .voice-row span { color: var(--f-muted); }
+  .voice-row b { font-weight: 600; color: var(--f-lime); }
+  .voice-row s { color: var(--f-muted); opacity: .7; }
+  .voice-row.head span { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+  .chapter .note strong { color: var(--f-ink); font-weight: 600; }
+
   .art.airbnb-art { background: radial-gradient(circle at 70% 28%, rgba(255, 90, 95, .32), transparent 55%), radial-gradient(circle at 18% 88%, rgba(255, 170, 160, .12), transparent 50%), #0f110e; }
 
   /* about page */
@@ -530,4 +549,9 @@
   .timeline-l li { grid-template-columns: 72px minmax(0, 1fr); }
     nav ul a.pill { min-width: 0; padding: 6px 14px; }
   }
+}
+
+@media (max-width: 680px) {
+  .voice-row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .voice-row.head { display: none; }
 }
