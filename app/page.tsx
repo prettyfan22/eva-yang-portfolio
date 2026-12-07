@@ -30,7 +30,7 @@ export default function Home() {
         <div className="wrap">
           <div className="work-head">
             <h2>Selected work</h2>
-            <p className="lede">From the first interview to the launch plan: a fintech launch at USC, a small-business rebrand in Vancouver, client briefs for Archer Aviation and Earthmeal, pitches for Louis Vuitton and Airbnb, audience strategy on my own channels and qualitative research at the University of British Columbia&apos;s Sauder School of Business.</p>
+            <p className="lede">From the first interview to the launch plan: a fintech launch at USC, a small-business rebrand in Vancouver, a conjoint study for Nordstrom, client briefs for Archer Aviation, BiotechBeauty and Earthmeal, pitches for Louis Vuitton and Airbnb, GA4 analysis of an online store, launch video for a student venture, audience strategy on my own channels and qualitative research at the University of British Columbia&apos;s Sauder School of Business.</p>
           </div>
           <div className="tiles">
             <Tile href="/fluo" title="Fluo" tags="Research · Positioning · Business model · Launch plan" flag="Semi-finalist" artClass="fluo-art" wide>
@@ -39,8 +39,17 @@ export default function Home() {
             <Tile href="/nutea" title="Nü Tea" tags="Brand audit · Segmentation · Repositioning · Promotions" artClass="logo-art nutea-art">
               <img src="/img/logo-nutea-light.png" alt="" width="1000" height="305" />
             </Tile>
+            <Tile href="/nordstrom" title="Nordstrom student plan" tags="Conjoint analysis · Latent class segmentation · Market simulation" artClass="word-art nordstrom-art" wide>
+              <span className="word-mark" aria-hidden="true">Nordstrom<small>× students</small></span>
+            </Tile>
             <Tile href="/archer" title="Archer Aviation" tags="Integrated marketing plan · LA28 · Market analysis" artClass="logo-art archer-art">
               <img src="/img/logo-archer.svg" alt="" width="180" height="44" />
+            </Tile>
+            <Tile href="/analytics" title="Store analytics" tags="GA4 · Funnel analysis · ROAS and LTV to CAC" artClass="word-art ga-art">
+              <span className="word-mark" aria-hidden="true">GA4</span>
+            </Tile>
+            <Tile href="/goop" title="The Skin Check" tags="IRL to social activation · BiotechBeauty × goop" artClass="word-art goop-art">
+              <span className="word-mark" aria-hidden="true">The Skin<br />Check</span>
             </Tile>
             <Tile href="/reborn" title="Reborn by LV" tags="Product launch pitch · Luxury fragrance" artClass="logo-art lv-art">
               <img src="/img/logo-lv.png" alt="" width="661" height="800" />
@@ -51,7 +60,10 @@ export default function Home() {
             <Tile href="/airbnb" title="Airbnb" tags="Crisis communication · Stakeholder trust" artClass="logo-art airbnb-art">
               <img src="/img/logo-airbnb.svg" alt="" width="320" height="100" />
             </Tile>
-            <Tile href="/channels" title="Audience lab" tags="Bilingual content strategy · Douyin · Xiaohongshu" artClass="logo-art icon xhs-art">
+            <Tile href="/rekindle" title="Rekindle launch" tags="Short-form video · Scripting, filming, editing · Enactus UBC" artClass="word-art rekindle-art">
+              <span className="word-mark" aria-hidden="true">Rekindle</span>
+            </Tile>
+            <Tile href="/channels" title="Audience lab" tags="Bilingual content strategy · Douyin · Xiaohongshu" artClass="logo-art icon xhs-art" wide>
               <img src="/img/logo-xhs.png" alt="" width="256" height="256" />
             </Tile>
             <Tile href="/research" title="Passing the torch" tags="Qualitative research · UBC Sauder" artClass="logo-art sauder-art">
@@ -71,6 +83,8 @@ export default function Home() {
             <li>Business models &amp; partnerships</li>
             <li>Segmentation &amp; promotions</li>
             <li>Channel strategy, EN &amp; CN</li>
+            <li>Conjoint &amp; market simulation</li>
+            <li>GA4 &amp; paid media analytics</li>
           </ul>
         </div>
       </section>

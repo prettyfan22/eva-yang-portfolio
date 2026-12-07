@@ -83,7 +83,7 @@ export default function Archer() {
         </div>
       </section>
 
-      <div className="wrap next"><Link href="/reborn"><span><small>Next project</small><b>Reborn by Louis Vuitton</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
+      <div className="wrap next"><Link href="/analytics"><span><small>Next project</small><b>Store analytics</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
   );
 }

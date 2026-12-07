@@ -45,7 +45,7 @@ export default function Nutea() {
         </div>
       </section>
 
-      <div className="wrap next"><Link href="/archer"><span><small>Next project</small><b>Archer Aviation</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
+      <div className="wrap next"><Link href="/nordstrom"><span><small>Next project</small><b>Nordstrom student plan</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
   );
 }
