@@ -41,13 +41,13 @@ export default function Nordstrom() {
               <h4>My part: building the offer one lever at a time.</h4>
               <div className="pcard">
                 <p>Simulated share of preference for Nordstrom, against Sephora and Ulta as they are today</p>
-                <ol className="timeline-l">
-                  <li><b>14%</b><span><strong>Nordy Club today.</strong> Already free, yet it wins few students. Free isn&apos;t enough.</span></li>
-                  <li><b>+28 pts</b><span><strong>1.7x student multiplier.</strong> The biggest single lever.</span></li>
-                  <li><b>+11 pts</b><span><strong>Combined skincare and makeup appointment.</strong> Builds on consultations Nordstrom already offers.</span></li>
-                  <li><b>+7 pts</b><span><strong>100 points worth $3.</strong> Closes the redemption gap with Sephora and Ulta.</span></li>
-                  <li><b>60%</b><span><strong>Full student tier,</strong> against 32% for Sephora.</span></li>
-                </ol>
+                <div className="bars" role="img" aria-label="Waterfall: Nordy Club today 14%, plus 28 points from a 1.7x multiplier, plus 11 from the combined appointment, plus 7 from 100 points worth $3, for 60% with the full student tier against 32% for Sephora.">
+                  <div className="bar-row"><span><strong>Nordy Club today</strong>Already free, yet it wins few students</span><span className="track"><i style={{ left: "0%", width: "14%" }} /></span><b>14%</b></div>
+                  <div className="bar-row up"><span><strong>1.7x student multiplier</strong>The biggest single lever</span><span className="track"><i style={{ left: "14%", width: "28%" }} /></span><b>+28</b></div>
+                  <div className="bar-row up"><span><strong>Skincare + makeup appointment</strong>Builds on consultations Nordstrom already offers</span><span className="track"><i style={{ left: "42%", width: "11%" }} /></span><b>+11</b></div>
+                  <div className="bar-row up"><span><strong>100 points worth $3</strong>Closes the redemption gap</span><span className="track"><i style={{ left: "53%", width: "7%" }} /></span><b>+7</b></div>
+                  <div className="bar-row total"><span><strong>Full student tier</strong>Sephora at 32%, marked by the line</span><span className="track"><i style={{ left: "0%", width: "60%" }} /><em style={{ left: "32%" }} aria-hidden="true" /></span><b>60%</b></div>
+                </div>
               </div>
             </div>
             <div className="chapter-l reveal">

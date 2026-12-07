@@ -520,6 +520,21 @@
   .art.goop-art { background: radial-gradient(circle at 70% 28%, rgba(232, 200, 186, .3), transparent 55%), radial-gradient(circle at 18% 88%, rgba(150, 170, 150, .2), transparent 50%), #15120f; }
   .art.rekindle-art { background: radial-gradient(circle at 72% 28%, rgba(222, 140, 70, .34), transparent 55%), radial-gradient(circle at 18% 88%, rgba(120, 80, 45, .4), transparent 55%), #14100c; }
 
+  /* simple bar charts built from the project numbers */
+  .bars { display: grid; gap: 0; border-top: 1px solid var(--line); }
+  .bar-row { display: grid; grid-template-columns: minmax(150px, 34%) minmax(0, 1fr) 52px; gap: 14px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+  .bar-row > span:first-child { display: grid; gap: 2px; font-size: 13px; color: var(--ink-2); line-height: 1.35; }
+  .bar-row strong { font-size: 14.5px; font-weight: 600; color: var(--ink); }
+  .bar-row .track { position: relative; height: 22px; border-radius: 6px; background: rgba(35, 37, 31, .06); }
+  .bar-row .track i { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 6px; background: var(--sage); }
+  .bar-row.up .track i { background: var(--figure); }
+  .bar-row.total .track i { background: var(--ink); }
+  .bar-row.low .track i { background: #b9b39f; }
+  .bar-row .track em { position: absolute; top: -5px; bottom: -5px; width: 2px; margin-left: -1px; background: #b3402f; }
+  .bar-row b { font: 400 24px/1 var(--display); letter-spacing: .02em; color: var(--ink); text-align: right; }
+  .bars-note { font-size: 13px !important; color: var(--ink-2); }
+  .bars-note::before { content: ""; display: inline-block; width: 2px; height: 12px; margin-right: 8px; vertical-align: -1px; background: #b3402f; }
+
   /* Fluo brand voice table */
   .voice { display: grid; gap: 0; }
   .voice-row { display: grid; grid-template-columns: 1fr 1.2fr 1.2fr; gap: 16px; padding-block: 12px; border-bottom: 1px solid rgba(242, 244, 236, .12); font-size: 14.5px; align-items: baseline; }
@@ -554,4 +569,6 @@
 @media (max-width: 680px) {
   .voice-row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .voice-row.head { display: none; }
+  .bar-row { grid-template-columns: minmax(0, 1fr) 48px; }
+  .bar-row > span:first-child { grid-column: 1 / -1; }
 }

@@ -42,6 +42,16 @@ export default function Analytics() {
             </div>
             <div className="chapter-l reveal">
               <h4>Which channels pay back.</h4>
+              <div className="pcard">
+                <p>LTV to CAC by channel, with the 2.0 floor the campaign needs to stay profitable</p>
+                <div className="bars" role="img" aria-label="LTV to CAC: social 4.68, shopping 3.66, display 1.78, search 1.72. Only social and shopping clear the 2.0 floor.">
+                  <div className="bar-row"><span><strong>Social</strong>4.67 ROAS</span><span className="track"><i style={{ width: "93.6%" }} /><em style={{ left: "40%" }} aria-hidden="true" /></span><b>4.68</b></div>
+                  <div className="bar-row"><span><strong>Shopping</strong>3.55 ROAS</span><span className="track"><i style={{ width: "73.2%" }} /><em style={{ left: "40%" }} aria-hidden="true" /></span><b>3.66</b></div>
+                  <div className="bar-row low"><span><strong>Display</strong>1.76 ROAS</span><span className="track"><i style={{ width: "35.6%" }} /><em style={{ left: "40%" }} aria-hidden="true" /></span><b>1.78</b></div>
+                  <div className="bar-row low"><span><strong>Search</strong>1.71 ROAS</span><span className="track"><i style={{ width: "34.4%" }} /><em style={{ left: "40%" }} aria-hidden="true" /></span><b>1.72</b></div>
+                </div>
+                <p className="bars-note">Line marks the 2.0 floor</p>
+              </div>
               <div className="pgrid">
                 <div className="pcard"><h5>Social ads</h5><p>4.67 ROAS and 4.68 LTV to CAC. The best return in the campaign.</p></div>
                 <div className="pcard"><h5>Shopping ads</h5><p>3.55 ROAS, and the highest share of new customers who buy, at 23%.</p></div>
