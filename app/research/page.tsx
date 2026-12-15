@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CaseBrief } from "@/components/case-brief";
 
 export const metadata: Metadata = { title: "Small Business Research", description: "How small businesses pass the torch: a grounded-theory study of family business succession." };
 
@@ -11,7 +12,15 @@ export default function Research() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Passing the torch</h1>
           <p className="lede">How small businesses pass the torch: a grounded-theory study of family business succession.</p>
-          <dl className="meta"><div><dt>Role</dt><dd>Business Research Assistant</dd></div><div><dt>When</dt><dd>2025 – now</dd></div><div><dt>Where</dt><dd>UBC Sauder School of Business</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>Family business succession study · UBC Sauder School of Business</dd></div><div><dt>My role</dt><dd>Business Research Assistant</dd></div><div><dt>Timeline</dt><dd>Oct 2025 – now</dd></div></dl>
+          <CaseBrief
+            challenge="Small family businesses rarely plan who takes over, and there is little research on how they actually pass the torch."
+            goal="A grounded-theory account of succession, written up as teaching cases."
+            strategy="Let the theory come from the field: interview owners first, then code what they say."
+            execution="Recruited and interviewed 30+ local small businesses, designed the team’s AI transcription pipeline, and built 500+ qualitative codes."
+            results="20+ hours of interviews captured and 80+ hours of manual transcription saved."
+            takeaway="Automate the slow parts so the team’s time goes to the part that needs people: making sense of the interviews."
+          />
         </div>
       </header>
 

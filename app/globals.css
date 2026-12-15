@@ -530,4 +530,40 @@
   .timeline-l li { grid-template-columns: 72px minmax(0, 1fr); }
     nav ul a.pill { min-width: 0; padding: 6px 14px; }
   }
+
+  /* Workshop checklist: résumé and contact from the first screen */
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .cta { display: inline-flex; align-items: center; padding: 13px 24px; border: 1px solid var(--ink); border-radius: 999px; font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: none; transition: background .2s, color .2s; }
+  .cta:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+  .cta.solid { background: var(--ink); color: var(--bg); }
+  .cta.solid:hover { background: color-mix(in srgb, var(--ink) 86%, var(--bg)); }
+  nav ul a.pill.solid { background: var(--sage); border-color: var(--sage); color: var(--bg); }
+
+  /* More projects: the three beyond the featured five */
+  .more { margin-top: clamp(40px, 5vw, 64px); }
+  .more h3 { font: 400 clamp(28px, 2.6vw, 36px)/1 var(--display); letter-spacing: .01em; }
+  .more ul { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 24px); }
+  .more a { display: grid; grid-template-columns: 112px minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 10px 18px 10px 10px; border: 1px solid var(--line); border-radius: var(--r-lg); color: var(--ink); text-decoration: none; transition: border-color .2s, transform .2s; }
+  .more a:hover { border-color: var(--ink-2); transform: translateY(-2px); }
+  .more .art { display: grid; place-items: center; height: 72px; border-radius: calc(var(--r-lg) * .6); overflow: hidden; }
+  .more .art img { max-width: 70%; max-height: 46%; width: auto; height: auto; }
+  .more .cap b { display: block; font: 400 clamp(20px, 1.6vw, 24px)/1.05 var(--display); letter-spacing: .01em; }
+  .more .cap span { display: block; margin-top: 4px; font-size: 13px; line-height: 1.35; color: var(--ink-2); }
+  .more .arrow { color: var(--ink-2); }
+
+  /* Case brief under each project header */
+  .brief { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px clamp(24px, 3vw, 48px); margin: 28px 0 0; padding-top: 28px; border-top: 1px solid var(--line); }
+  .brief div { display: grid; align-content: start; gap: 6px; }
+  .brief dt { font: 400 22px/1 var(--display); letter-spacing: .03em; color: var(--sage); }
+  .brief dd { margin: 0; font-size: 15.5px; line-height: 1.5; max-width: 42ch; }
+
+  @media (max-width: 920px) { .more ul { grid-template-columns: minmax(0, 1fr); max-width: 560px; } }
+  @media (max-width: 920px) { .brief { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 680px) {
+    .brief { grid-template-columns: minmax(0, 1fr); }
+    nav .brand { font-size: 20px; white-space: nowrap; }
+    nav ul { gap: 6px; }
+    nav ul a.pill { padding: 6px 10px; font-size: 13px; }
+  }
+  @media (max-width: 420px) { nav li:first-child { display: none; } }
 }

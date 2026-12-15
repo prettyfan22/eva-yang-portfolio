@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CaseBrief } from "@/components/case-brief";
 
 export const metadata: Metadata = { title: "Airbnb Budget Cuts", description: "How a marketing manager explains layoffs and budget cuts without losing the team's trust, using Airbnb's 2020 decisions." };
 
@@ -11,7 +12,15 @@ export default function Airbnb() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Cutting budgets, not trust</h1>
           <p className="lede">How a marketing manager explains layoffs and budget cuts without losing the team, built on Airbnb&apos;s 2020 decisions during COVID-19.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Team presentation · GSBA 542 Communication for Management</dd></div><div><dt>My part</dt><dd>Rebuilding morale and stakeholder trust; the retained employee in our live scene</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Group 6 · nine minutes</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>Team presentation · GSBA 542 Communication for Management</dd></div><div><dt>My role</dt><dd>Rebuilding morale and stakeholder trust; the retained employee in our live scene</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Group 6 · nine minutes</dd></div></dl>
+          <CaseBrief
+            challenge="In 2020 Airbnb cut about a quarter of its staff and $540.5M of performance marketing. The people who stayed needed a reason to trust the plan."
+            goal="Show how a manager explains cuts to their team without losing them."
+            strategy="One decision, four audiences, and the trust triangle: logic, authenticity and empathy."
+            execution="Our section on morale and stakeholder trust, and the retained employee in our live scene."
+            results="A Stop / Continue / Reassign plan, so four people aren’t asked to do the work of six."
+            takeaway="What a team hears first matters most: what’s decided, what’s still uncertain, and when they’ll hear more."
+          />
         </div>
       </header>
 
@@ -61,7 +70,7 @@ export default function Airbnb() {
         </div>
       </section>
 
-      <div className="wrap next"><Link href="/channels"><span><small>Next project</small><b>Audience lab</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
+      <div className="wrap next"><Link href="/research"><span><small>Next project</small><b>Passing the torch</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
   );
 }

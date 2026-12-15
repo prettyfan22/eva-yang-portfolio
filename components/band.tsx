@@ -3,6 +3,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { CopyEmail } from "@/components/copy-email";
 
 export const EMAIL = "yangeva0616@gmail.com";
+export const RESUME = "/eva-yang-resume.pdf";
 
 // Pill buttons on the sage band: shadcn's button, restyled to the band
 export const bandButton = (solid = false) =>
@@ -23,6 +24,7 @@ export function Band() {
             <a className={bandButton(true)} href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <CopyEmail className={bandButton()} email={EMAIL} />
             <a className={bandButton()} href="https://www.linkedin.com/in/evayang02/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a className={bandButton()} href={RESUME} target="_blank" rel="noopener">Résumé (PDF) ↗</a>
           </div>
         </div>
       </section>

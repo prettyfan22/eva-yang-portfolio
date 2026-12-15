@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CaseBrief } from "@/components/case-brief";
 import { ZoomImage } from "@/components/zoom-image";
 
 export const metadata: Metadata = { title: "Nü Tea Rebrand", description: "Turning a neighbourhood tea shop that looked like everyone else into the one known for fresh, local ingredients." };
@@ -12,7 +13,15 @@ export default function Nutea() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Repositioning Nü Tea</h1>
           <p className="lede">Turning a neighbourhood tea shop that looked like everyone else into the one known for fresh, local ingredients.</p>
-          <dl className="meta"><div><dt>Role</dt><dd>Marketing &amp; Branding Lead</dd></div><div><dt>When</dt><dd>2025 · Vancouver</dd></div><div><dt>Focus</dt><dd>Brand audit · Segmentation · Promotions</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>Independent tea shop in Vancouver’s crowded tea market</dd></div><div><dt>My role</dt><dd>Marketing &amp; Branding Lead</dd></div><div><dt>Timeline</dt><dd>May – Aug 2025</dd></div></dl>
+          <CaseBrief
+            challenge="Vancouver’s tea market is crowded, and Nü Tea looked like every other shop on the street."
+            goal="Give customers a clear reason to choose Nü Tea, and grow sales."
+            strategy="A brand audit and customer segmentation, then a repositioning around fresh, clean ingredients from trusted local suppliers."
+            execution="Briefed designers on the new identity, built a seasonal promotion calendar from the segments, and ran bilingual Instagram and Xiaohongshu campaigns."
+            results="+18% sales and +11% average order value; +1,300% social views and +933% shares."
+            takeaway="A new look only pays off when the promotions follow the segments. The seasonal calendar is what moved sales."
+          />
         </div>
       </header>
 

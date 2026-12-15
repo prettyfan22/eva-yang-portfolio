@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CaseBrief } from "@/components/case-brief";
 import { ZoomImage } from "@/components/zoom-image";
 
 export const metadata: Metadata = { title: "Audience Lab", description: "Testing what audiences respond to, on my own bilingual channels." };
@@ -12,7 +13,15 @@ export default function Channels() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Audience lab</h1>
           <p className="lede">Testing what audiences respond to, on my own bilingual channels.</p>
-          <dl className="meta"><div><dt>Role</dt><dd>Creator &amp; strategist, Eva爱喝美式</dd></div><div><dt>When</dt><dd>2020 – now</dd></div><div><dt>Platforms</dt><dd>Douyin · Xiaohongshu</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>My own bilingual channels, Eva爱喝美式 · personal project</dd></div><div><dt>My role</dt><dd>Creator &amp; strategist</dd></div><div><dt>Timeline</dt><dd>2020 – now</dd></div></dl>
+          <CaseBrief
+            challenge="Gen Z audiences in China and North America decide in seconds what deserves their attention, and each platform rewards something different."
+            goal="Grow a bilingual audience that brands want to work with."
+            strategy="Treat every post as a test of a hook, a format or a segment, and let the analytics decide what comes next."
+            execution="Full-cycle production on Douyin and Xiaohongshu, and brand collaborations run end to end, from outreach and briefs to approval and publishing."
+            results="12M+ views on one Douyin video, 300K+ likes on Douyin, and 30+ brand collaborations on Xiaohongshu."
+            takeaway="Relatable stories travel on Douyin; useful guides get saved on Xiaohongshu. Same creator, different job on each platform."
+          />
         </div>
       </header>
 
@@ -43,7 +52,7 @@ export default function Channels() {
         </div>
       </section>
 
-      <div className="wrap next"><Link href="/research"><span><small>Next project</small><b>Passing the torch</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
+      <div className="wrap next"><Link href="/earthmeal"><span><small>Next project</small><b>Earthmeal</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
   );
 }

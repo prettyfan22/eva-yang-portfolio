@@ -1,6 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
 import { Tile } from "@/components/tile";
 import { WorkDetent } from "@/components/work-detent";
+import { RESUME } from "@/components/band";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -10,7 +12,11 @@ export default function Home() {
           <div className="hero-grid">
             <div>
               <h1>Eva Yang</h1>
-              <p className="lede">I turn customer research into <strong>positioning, launch plans and campaigns that move numbers.</strong> MS Marketing (Analytics) at USC Marshall.</p>
+              <p className="lede">Brand and consumer insights marketer. I turn customer research into <strong>positioning, launch plans and campaigns that move numbers.</strong> MS Marketing (Analytics) at USC Marshall.</p>
+              <div className="hero-actions">
+                <a className="cta solid" href={RESUME} target="_blank" rel="noopener">Download résumé</a>
+                <a className="cta" href="#contact">Get in touch</a>
+              </div>
             </div>
             <figure>
               <img src="/img/hero.jpg" alt="Eva Yang at a café table in Vancouver" width="825" height="1100" />
@@ -30,7 +36,7 @@ export default function Home() {
         <div className="wrap">
           <div className="work-head">
             <h2>Selected work</h2>
-            <p className="lede">From the first interview to the launch plan: a fintech launch at USC, a small-business rebrand in Vancouver, client briefs for Archer Aviation and Earthmeal, pitches for Louis Vuitton and Airbnb, audience strategy on my own channels and qualitative research at the University of British Columbia&apos;s Sauder School of Business.</p>
+            <p className="lede">Five projects that show how I work, from the first customer interview to the launch plan: a fintech launch at USC, a rebrand for a Vancouver tea shop, an LA28 plan for Archer Aviation, a pitch to Louis Vuitton&apos;s board and audience strategy on my own channels.</p>
           </div>
           <div className="tiles">
             <Tile href="/fluo" title="Fluo" tags="Research · Positioning · Business model · Launch plan" flag="Semi-finalist" artClass="fluo-art" wide>
@@ -45,18 +51,17 @@ export default function Home() {
             <Tile href="/reborn" title="Reborn by LV" tags="Product launch pitch · Luxury fragrance" artClass="logo-art lv-art">
               <img src="/img/logo-lv.png" alt="" width="661" height="800" />
             </Tile>
-            <Tile href="/earthmeal" title="Earthmeal" tags="Experiential event · Live social campaign" artClass="logo-art earthmeal-art">
-              <img src="/img/logo-earthmeal.svg" alt="" width="556" height="88" />
-            </Tile>
-            <Tile href="/airbnb" title="Airbnb" tags="Crisis communication · Stakeholder trust" artClass="logo-art airbnb-art">
-              <img src="/img/logo-airbnb.svg" alt="" width="320" height="100" />
-            </Tile>
             <Tile href="/channels" title="Audience lab" tags="Bilingual content strategy · Douyin · Xiaohongshu" artClass="logo-art icon xhs-art">
               <img src="/img/logo-xhs.png" alt="" width="256" height="256" />
             </Tile>
-            <Tile href="/research" title="Passing the torch" tags="Qualitative research · UBC Sauder" artClass="logo-art sauder-art">
-              <img src="/img/logo-sauder-white.png" alt="" width="716" height="174" />
-            </Tile>
+          </div>
+          <div className="more">
+            <h3>More projects</h3>
+            <ul>
+              <li><Link href="/earthmeal"><span className="art logo-art earthmeal-art"><img src="/img/logo-earthmeal.svg" alt="" width="556" height="88" /></span><span className="cap"><b>Earthmeal</b><span>Experiential event · Live social campaign</span></span><span className="arrow" aria-hidden="true">→</span></Link></li>
+              <li><Link href="/airbnb"><span className="art logo-art airbnb-art"><img src="/img/logo-airbnb.svg" alt="" width="320" height="100" /></span><span className="cap"><b>Airbnb</b><span>Crisis communication · Stakeholder trust</span></span><span className="arrow" aria-hidden="true">→</span></Link></li>
+              <li><Link href="/research"><span className="art logo-art sauder-art"><img src="/img/logo-sauder-white.png" alt="" width="716" height="174" /></span><span className="cap"><b>Passing the torch</b><span>Qualitative research · UBC Sauder</span></span><span className="arrow" aria-hidden="true">→</span></Link></li>
+            </ul>
           </div>
         </div>
       </section>
