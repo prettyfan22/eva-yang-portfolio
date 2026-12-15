@@ -39,7 +39,7 @@ export default function Home() {
             <p className="lede">Five projects that show how I work, from the first customer interview to the launch plan: a fintech launch at USC, a rebrand for a Vancouver tea shop, an LA28 plan for Archer Aviation, a pitch to Louis Vuitton&apos;s board and audience strategy on my own channels.</p>
           </div>
           <div className="tiles">
-            <Tile href="/fluo" title="Fluo" tags="Research · Positioning · Business model · Launch plan" flag="Semi-finalist" artClass="fluo-art" wide>
+            <Tile href="/fluo" title="Fluo" tags="Survey research · Competitor analysis · Brand voice · Messaging" flag="Semi-finalist" artClass="fluo-art" wide>
               <span className="fluo-mark" aria-hidden="true">fluo<i>.</i></span>
             </Tile>
             <Tile href="/nutea" title="Nü Tea" tags="Brand audit · Segmentation · Repositioning · Promotions" artClass="logo-art nutea-art">

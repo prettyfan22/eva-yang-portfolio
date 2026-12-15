@@ -13,14 +13,14 @@ export default function Fluo() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Launching <span className="wordmark">fluo<i>.</i></span></h1>
           <p className="lede">A money app for socially active college students, taken from research to launch plan in a two-week case competition.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>USC Marshall MSMKT Case Competition · Semi-finalist</dd></div><div><dt>My role</dt><dd>Business model, roadmap, launch plan, website demo</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · two weeks · team of five</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>USC Marshall MSMKT Case Competition · Semi-finalist</dd></div><div><dt>My role</dt><dd>Competitor analysis, survey analysis, brand archetype and messaging</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · two weeks · team of five</dd></div></dl>
           <CaseBrief
             challenge="Students want help paying for the fun, but budgeting apps feel like a lecture, and most can’t see where their money goes."
             goal="A launch plan that gets USC students onto a new money app, judged by a case-competition panel in two weeks."
-            strategy="Position Fluo as permissive, not restrictive: a Money Buddy that says yes, within reason. Free for students, paid by merchants."
-            execution="The business model, product roadmap, USC launch plan and website demo, built on our 99-response student survey."
+            strategy="Lead with what students said they want: spend visibility and rewards were the top adoption hooks, rent ranked last. Position Fluo as permissive, not restrictive."
+            execution="Built the competitor and substitute analysis, cleaned and cross-tabbed our 99-response Qualtrics survey, created The Curator brand archetype and voice guide, and wrote the hero line and two messages for A/B testing."
             results="Semi-finalist in the USC Marshall MSMKT Case Competition."
-            takeaway="Survey data settles arguments. Once 72% of students said they worried about privacy, a named bank partner went into the launch plan."
+            takeaway="Survey data settles arguments. Once the cross-tabs showed rent ranked last, we led with spend visibility and rewards instead."
           />
         </div>
       </header>

@@ -24,7 +24,7 @@ export default function About() {
             <h2>From science<br />to strategy</h2>
             <ol>
               <li><span className="when">2026 – 2027</span><div><h4>MS Marketing, Analytics</h4><div className="org">USC Marshall School of Business</div><p>VP, Student Advising Committee. Marketing Case Competition semi-finalist (Fluo).</p></div></li>
-              <li><span className="when">2025 – now</span><div><h4>Business Research Assistant</h4><div className="org">UBC Sauder School of Business</div><p>Family business succession study, being written up as a Harvard Business case study.</p></div></li>
+              <li><span className="when">2025 – now</span><div><h4>Business Research Assistant</h4><div className="org">UBC Sauder School of Business</div><p>Co-authoring a teaching case on cross-cultural family business succession, and finalizing another from field interviews for Ivey Publishing.</p></div></li>
               <li><span className="when">2025</span><div><h4>Marketing &amp; Branding Lead</h4><div className="org">Nü Tea (Top Gain Kao Ltd.), Vancouver</div></div></li>
               <li><span className="when">2024 – 2025</span><div><h4>Regulatory Affairs Intern</h4><div className="org">Daiya Foods, Burnaby</div><p>Advised product launches across Canada, the U.S., the EU and Southeast Asia. Automated a 50,000+ data point allergen and certification database, cutting SKU review time 3x.</p></div></li>
               <li><span className="when">2020 – now</span><div><h4>Digital Content Creator</h4><div className="org">Xiaohongshu &amp; Douyin</div></div></li>

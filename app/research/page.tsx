@@ -18,7 +18,7 @@ export default function Research() {
             goal="A grounded-theory account of succession, written up as teaching cases."
             strategy="Let the theory come from the field: interview owners first, then code what they say."
             execution="Recruited and interviewed 30+ local small businesses, designed the team’s AI transcription pipeline, and built 500+ qualitative codes."
-            results="20+ hours of interviews captured and 80+ hours of manual transcription saved."
+            results="20+ hours of interviews captured, 80+ hours of manual transcription saved, and a teaching case being finalized for Ivey Publishing."
             takeaway="Automate the slow parts so the team’s time goes to the part that needs people: making sense of the interviews."
           />
         </div>
@@ -28,7 +28,7 @@ export default function Research() {
         <div className="wrap research">
           <div className="copy reveal">
             <p>As a Business Research Assistant at UBC Sauder, I recruit and interview local small business owners for a grounded-theory study of family business succession. I also designed the AI transcription pipeline the team now uses.</p>
-            <p>The findings are being written up as a Harvard Business case study.</p>
+            <p>The work is becoming two teaching cases: one I wrote from field interviews with a small business, being finalized for submission to Ivey Publishing, and one I&apos;m co-authoring on cross-cultural family business succession with a secured publisher.</p>
           </div>
           <div className="copy reveal">
             <div className="stats">

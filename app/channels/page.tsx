@@ -19,7 +19,7 @@ export default function Channels() {
             goal="Grow a bilingual audience that brands want to work with."
             strategy="Treat every post as a test of a hook, a format or a segment, and let the analytics decide what comes next."
             execution="Full-cycle production on Douyin and Xiaohongshu, and brand collaborations run end to end, from outreach and briefs to approval and publishing."
-            results="12M+ views on one Douyin video, 300K+ likes on Douyin, and 30+ brand collaborations on Xiaohongshu."
+            results="12M+ views on one Douyin video, 300K+ likes on Douyin, and 20+ brand collaborations run end to end."
             takeaway="Relatable stories travel on Douyin; useful guides get saved on Xiaohongshu. Same creator, different job on each platform."
           />
         </div>
@@ -29,12 +29,12 @@ export default function Channels() {
         <div className="wrap story">
           <div className="story-text">
             <p>Since 2020 I&apos;ve run bilingual channels on Douyin and Xiaohongshu as Eva爱喝美式, and I use them as a lab. Each post tests a hook, a format or a segment, and the analytics show what earns attention with Gen Z audiences in China and North America.</p>
-            <p>Relatable student stories travel furthest on Douyin, where one video passed 12 million views. On Xiaohongshu, practical city guides and restaurant reviews get saved and shared, and that audience has brought in 30+ brand partnerships.</p>
+            <p>Relatable student stories travel furthest on Douyin, where one video passed 12 million views. On Xiaohongshu, practical city guides and restaurant reviews get saved and shared, and that audience has brought in 20+ brand collaborations, run end to end.</p>
             <div className="stats">
               <div><b>12M+</b><span>Views on one Douyin video</span></div>
               <div><b>300K+</b><span>Likes on Douyin</span></div>
-              <div><b>30+</b><span>Brand collaborations on Xiaohongshu</span></div>
-              <div><b>14K+</b><span>Likes and saves on Xiaohongshu</span></div>
+              <div><b>20+</b><span>Brand collaborations, run end to end</span></div>
+              <div><b>7K+</b><span>Likes and 4K+ saves on Xiaohongshu</span></div>
             </div>
             <a className="link-more" href="https://www.xiaohongshu.com/user/profile/5d670be20000000001002a9d" target="_blank" rel="noopener">See my Xiaohongshu ↗</a>
           </div>
