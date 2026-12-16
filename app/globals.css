@@ -469,7 +469,7 @@
   .page-head h1 .wordmark { font-size: .7em; }
   .page-head .lede { margin-top: 20px; max-width: 46ch; }
   .meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: clamp(32px, 4vw, 48px) 0 0; padding-top: 24px; border-top: 1px solid var(--line); }
-  .meta div { display: grid; gap: 4px; }
+  .meta div { display: grid; gap: 4px; align-content: start; }
   .meta dt { font-size: 14px; color: var(--ink-2); }
   .meta dd { margin: 0; font-size: 16px; }
   .next a { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: clamp(40px, 5vw, 64px); border-top: 1px solid var(--line); text-decoration: none; }
@@ -566,4 +566,26 @@
     nav ul a.pill { padding: 6px 10px; font-size: 13px; }
   }
   @media (max-width: 420px) { nav li:first-child { display: none; } }
+
+  /* Lenovo tile: a type mark on a warm red glow */
+  .art.lenovo-art { background: radial-gradient(circle at 72% 26%, rgba(226, 35, 26, .36), transparent 55%), radial-gradient(circle at 18% 88%, rgba(255, 170, 120, .14), transparent 50%), #130f0e; }
+  .lenovo-mark { display: grid; justify-items: start; gap: 6px; font: 700 clamp(40px, 4.6vw, 64px)/1 var(--fluo); letter-spacing: -0.03em; color: #f4f1ec; }
+  .lenovo-mark i { font-style: normal; font-size: .32em; font-weight: 600; letter-spacing: .42em; color: #ff8a7a; }
+
+  /* Project meta: tools and deliverables sit on a second row */
+  .meta .span2 { grid-column: span 2; }
+  @media (max-width: 680px) { .meta .span2 { grid-column: auto; } }
+
+  /* The nav link to #work lands with the heading clear of the sticky nav */
+  #work { scroll-margin-top: 72px; }
+
+  /* A full deck under a case study */
+  .deck-section h2 { font-size: clamp(40px, 5vw, 72px); margin-bottom: clamp(24px, 3vw, 40px); }
+  .deck { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+  .deck .zoom img { box-shadow: 0 1px 0 var(--line), 0 18px 40px -28px rgba(0, 0, 0, .35); }
+  @media (max-width: 920px) { .deck { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .deck { grid-template-columns: minmax(0, 1fr); } }
+
+  /* Three phone-shaped posts side by side */
+  .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.6vw, 18px); align-items: start; }
 }

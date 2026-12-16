@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CaseBrief } from "@/components/case-brief";
 import { ZoomImage } from "@/components/zoom-image";
 
-export const metadata: Metadata = { title: "Nü Tea Rebrand", description: "Turning a neighbourhood tea shop that looked like everyone else into the one known for fresh, local ingredients." };
+export const metadata: Metadata = { title: "Nü Tea Rebrand", description: "Turning a neighborhood tea shop that looked like everyone else into the one known for fresh, local ingredients." };
 
 export default function Nutea() {
   return (
@@ -12,8 +12,8 @@ export default function Nutea() {
         <div className="wrap">
           <Link className="back" href="/#work">← All work</Link>
           <h1>Repositioning Nü Tea</h1>
-          <p className="lede">Turning a neighbourhood tea shop that looked like everyone else into the one known for fresh, local ingredients.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Independent tea shop in Vancouver’s crowded tea market</dd></div><div><dt>My role</dt><dd>Marketing &amp; Branding Lead</dd></div><div><dt>Timeline</dt><dd>May – Aug 2025</dd></div></dl>
+          <p className="lede">Turning a neighborhood tea shop that looked like everyone else into the one known for fresh, local ingredients.</p>
+          <dl className="meta"><div><dt>Context</dt><dd>Independent tea shop in Vancouver’s crowded tea market</dd></div><div><dt>My role</dt><dd>Marketing &amp; Branding Lead</dd></div><div><dt>Timeline</dt><dd>May – Aug 2025</dd></div><div><dt>Tools &amp; methods</dt><dd>Brand audit, customer segmentation, promotion calendar, Instagram and Xiaohongshu</dd></div><div className="span2"><dt>Deliverables</dt><dd>Repositioning and an identity brief, a new menu and loyalty card made with the designers, a seasonal promotion calendar and bilingual social campaigns</dd></div></dl>
           <CaseBrief
             challenge="Vancouver’s tea market is crowded, and Nü Tea looked like every other shop on the street."
             goal="Give customers a clear reason to choose Nü Tea, and grow sales."

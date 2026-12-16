@@ -12,7 +12,7 @@ export default function Airbnb() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Cutting budgets, not trust</h1>
           <p className="lede">How a marketing manager explains layoffs and budget cuts without losing the team, built on Airbnb&apos;s 2020 decisions during COVID-19.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Team presentation · GSBA 542 Communication for Management</dd></div><div><dt>My role</dt><dd>Rebuilding morale and stakeholder trust; the retained employee in our live scene</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Group 6 · nine minutes</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>Team presentation · GSBA 542 Communication for Management</dd></div><div><dt>My role</dt><dd>Rebuilding morale and stakeholder trust; the retained employee in our live scene</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Group 6 · nine minutes</dd></div><div><dt>Tools &amp; methods</dt><dd>Stakeholder mapping, crisis communication, role play</dd></div><div className="span2"><dt>Deliverables</dt><dd>A nine-minute team presentation with a live scene</dd></div></dl>
           <CaseBrief
             challenge="In 2020 Airbnb cut about a quarter of its staff and $540.5M of performance marketing. The people who stayed needed a reason to trust the plan."
             goal="Show how a manager explains cuts to their team without losing them."

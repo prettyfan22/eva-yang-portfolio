@@ -6,8 +6,8 @@ import { motion, useMotionValue, useMotionValueEvent, useScroll } from "motion/r
 const LIKES = [
   { key: "smell", label: "Smell", img: "/img/like-smell.jpg", text: "For perfume, I reach for santal, pink pepper rose and osmanthus: cool, woody, unisex scents that help me unwind. They're easy to share with almost anyone, and quietly say calm, mature and capable. At home, it's bergamot and rose oils." },
   { key: "sip", label: "Sip", img: "/img/like-sip.jpg", text: "My mornings start with an iced pour-over, made with Geisha beans if my budget worked out that month. My evenings end with a glass of French or Napa Chardonnay." },
-  { key: "savour", label: "Savour", img: "/img/like-savour.jpg", text: "On weekends I bake rosemary and olive focaccia, mostly because I love the smell of the dough as it ferments. Food is my favourite way to get to know a culture, so I'll happily eat my way through Chinese, Korean, Japanese and Italian kitchens." },
-  { key: "play", label: "Play", img: "/img/like-play.jpg", text: "I recently traded the gym for badminton, and it turned out to be the perfect outlet for my competitive side. I get at least one practice in every week in LA, all so I can beat some uncs and friends back home in Vancouver and Calgary." },
+  { key: "savour", label: "Savor", img: "/img/like-savour.jpg", text: "On weekends I bake rosemary and olive focaccia, mostly because I love the smell of the dough as it ferments. Food is my favorite way to get to know a culture, so I'll happily eat my way through Chinese, Korean, Japanese and Italian kitchens." },
+  { key: "play", label: "Play", img: "/img/like-play.jpg", text: "I recently traded the gym for badminton, and it turned out to be the perfect outlet for my competitive side. I get at least one practice in every week in LA, and I play with friends whenever I’m back home in Vancouver and Calgary." },
   { key: "wander", label: "Wander", img: "/img/like-wander.jpg", text: "I love getting lost somewhere new: the concrete jungle of New York, cyberpunk Chongqing, K-drama Seoul, and every themed café I find along the way." },
 ];
 const PHOTOS = [{ key: "roots", img: "/img/wuhan.jpg" }, ...LIKES];
@@ -123,7 +123,7 @@ export function Interests() {
             <motion.div className="likes-intro" ref={intro} style={isDial ? { y: introY, opacity: introOpacity } : undefined}>
               <h3>Off the clock</h3>
               <p className="heart"><b>At heart, I&apos;m <span>Wuhanese</span>.</b>Nothing beats a bowl of <strong>热干面</strong> (reganmian): hot dry noodles coated in an equally dry sesame paste, born on the Hankou docks in the 1930s as a quick, filling breakfast for dockworkers.</p>
-              <p>From there, most of what I love comes down to exploring: new scents, new flavours, new places.</p>
+              <p>From there, most of what I love comes down to exploring: new scents, new flavors, new places.</p>
             </motion.div>
             <motion.figure className="frame" ref={frame} aria-hidden="true" style={isDial ? { y: frameY } : undefined}>
               {PHOTOS.map((p) => (

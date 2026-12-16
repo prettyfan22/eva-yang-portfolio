@@ -10,7 +10,7 @@ const SLIDES: [string, string][] = [
   ["03", "The hook: a bottle on my desk for six months, sold online in one week"],
   ["05", "What clients want: 59% want refillable, 42% pay more for personal, 13.2% niche fragrance growth"],
   ["06", "The proposal: your scent, a second life, from $159 per 7 oz candle, in six client steps"],
-  ["07", "The candle: leather handle, gold coaster lid, colour-matched wick, beeswax or soy, Marc Newson vessel"],
+  ["07", "The candle: leather handle, gold coaster lid, color-matched wick, beeswax or soy, Marc Newson vessel"],
   ["08", "The designer: Marc Newson, creator of Louis Vuitton's Horizon luggage"],
   ["11", "Why now: win back lost value, own the white space, get ahead of the rules"],
   ["12", "Next steps: New York launch event, six-month pilot, scale to 15 boutiques"],
@@ -25,7 +25,7 @@ export default function Reborn() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Reborn by Louis Vuitton</h1>
           <p className="lede">A boardroom pitch to turn the fragrance bottles clients have moved on from into made-to-order candles, and lapsed clients into returning ones.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Boardroom pitch to the LVMH board · GSBA 542</dd></div><div><dt>My role</dt><dd>Solo: concept, research, deck, script and delivery</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · five minutes</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>Boardroom pitch to the LVMH board · GSBA 542</dd></div><div><dt>My role</dt><dd>Solo: concept, research, deck, script and delivery</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · five minutes</dd></div><div><dt>Tools &amp; methods</dt><dd>Consumer research, revenue projections, regulation scan (France’s AGEC law)</dd></div><div className="span2"><dt>Deliverables</dt><dd>A 13-slide board deck, a script and a five-minute pitch delivered in role</dd></div></dl>
           <CaseBrief
             challenge="Clients finish or tire of a fragrance and resell the bottle online. That value, and that client, never come back to Louis Vuitton."
             goal="Bring lapsed fragrance clients back into the boutique, ahead of France’s AGEC anti-waste law."

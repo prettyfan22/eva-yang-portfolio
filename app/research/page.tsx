@@ -12,7 +12,7 @@ export default function Research() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Passing the torch</h1>
           <p className="lede">How small businesses pass the torch: a grounded-theory study of family business succession.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Family business succession study · UBC Sauder School of Business</dd></div><div><dt>My role</dt><dd>Business Research Assistant</dd></div><div><dt>Timeline</dt><dd>Oct 2025 – now</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>Family business succession study · UBC Sauder School of Business</dd></div><div><dt>My role</dt><dd>Business Research Assistant</dd></div><div><dt>Timeline</dt><dd>Oct 2025 – now</dd></div><div><dt>Tools &amp; methods</dt><dd>In-depth interviews, AI transcription pipeline, AI-assisted qualitative coding, grounded theory</dd></div><div className="span2"><dt>Deliverables</dt><dd>20+ hours of interview data, 500+ qualitative codes, and two teaching cases in progress</dd></div></dl>
           <CaseBrief
             challenge="Small family businesses rarely plan who takes over, and there is little research on how they actually pass the torch."
             goal="A grounded-theory account of succession, written up as teaching cases."

@@ -13,7 +13,7 @@ export default function Fluo() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Launching <span className="wordmark">fluo<i>.</i></span></h1>
           <p className="lede">A money app for socially active college students, taken from research to launch plan in a two-week case competition.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>USC Marshall MSMKT Case Competition · Semi-finalist</dd></div><div><dt>My role</dt><dd>Competitor analysis, survey analysis, brand archetype and messaging</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · two weeks · team of five</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>USC Marshall MSMKT Case Competition · Semi-finalist</dd></div><div><dt>My role</dt><dd>Competitor analysis, survey analysis, brand archetype and messaging</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · two weeks · team of five</dd></div><div><dt>Tools &amp; methods</dt><dd>Qualtrics survey (99 responses), cross-tabs, competitor and substitute mapping, brand archetypes</dd></div><div className="span2"><dt>Deliverables</dt><dd>Survey insights report, competitor analysis, The Curator voice guide, hero line and two A/B messages, and the semi-final pitch</dd></div></dl>
           <CaseBrief
             challenge="Students want help paying for the fun, but budgeting apps feel like a lecture, and most can’t see where their money goes."
             goal="A launch plan that gets USC students onto a new money app, judged by a case-competition panel in two weeks."

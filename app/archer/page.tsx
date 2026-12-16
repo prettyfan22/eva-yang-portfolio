@@ -1,6 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CaseBrief } from "@/components/case-brief";
+import { ZoomImage } from "@/components/zoom-image";
+
+const SLIDES: [string, string][] = [
+  ["01", "Title slide: Meet Me at Midnight. See it, hear it and sit inside it before anyone asks you to ride."],
+  ["02", "The challenge: 58% want to try an air taxi, but most can't say what one is"],
+  ["03", "The insight: people don't trust what they've never seen, or want what isn't meant for them"],
+  ["04", "The big idea: Meet Me at Midnight, built on see it fly, hear how quiet, sit inside"],
+  ["05", "Who it's for: three personas, first riders, amplifiers and the community"],
+  ["06", "Before the Games: Open Saturdays at Hawthorne, with targets for open days, visitors and understanding"],
+  ["07", "During the Games: the Flight Board at L.A. LIVE, 12 minutes by Midnight vs 58 by road"],
+  ["08", "After the Games: Your Next Flight, planned LA routes and 10,000 sign-ups"],
+  ["09", "How it all connects: paid, earned, shared and owned media before, during and after"],
+  ["10", "Results and investment: three targets and the $8M budget split"],
+  ["11", "The close: meet it before you ride it"],
+];
 
 export const metadata: Metadata = { title: "Archer Aviation Plan", description: "An integrated marketing plan that uses LA28 to turn an unfamiliar air taxi into something Angelenos understand, trust and remember." };
 
@@ -12,7 +27,7 @@ export default function Archer() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Meet Me at Midnight</h1>
           <p className="lede">An integrated marketing plan for Archer Aviation that uses the LA28 Games to turn an unfamiliar air taxi into something Angelenos understand, trust and want to ride.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Archer Aviation client brief · GSBA 528 Marketing Management</dd></div><div><dt>My role</dt><dd>Company and market analysis, SWOT, the pitch&apos;s hook and insight</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Team 10</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>Archer Aviation client brief · GSBA 528 Marketing Management</dd></div><div><dt>My role</dt><dd>Company and market analysis, SWOT, the pitch&apos;s hook and insight</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Team 10</dd></div><div><dt>Tools &amp; methods</dt><dd>SWOT, competitor mapping, personas, PESO media plan, Canva</dd></div><div className="span2"><dt>Deliverables</dt><dd>A written integrated strategic marketing plan, an 11-slide pitch deck and a pitch video</dd></div></dl>
           <CaseBrief
             challenge="Archer is LA28’s official air taxi, but most people have never seen one and picture a loud, risky helicopter."
             goal="Angelenos who understand, trust and want to ride Midnight before, during and after the Games."
@@ -55,13 +70,13 @@ export default function Archer() {
               <div className="pgrid">
                 <div className="pcard"><h5>First riders</h5><p>Daniel, 44, Santa Monica. Values the time saved, but needs proof it&apos;s safe.</p></div>
                 <div className="pcard"><h5>Amplifiers</h5><p>Maya, 26, Silver Lake. Excited to share a new LA experience, unsure it&apos;s meant for people like her.</p></div>
-                <div className="pcard"><h5>Neighbours</h5><p>Hannah, 38, Van Nuys. Curious about the technology and how flights may affect her street.</p></div>
+                <div className="pcard"><h5>Neighbors</h5><p>Hannah, 38, Van Nuys. Curious about the technology and how flights may affect her street.</p></div>
               </div>
             </div>
             <div className="chapter-l reveal">
               <h4>One invitation, before, during and after the Games.</h4>
               <ol className="timeline-l">
-                <li><b>Before</b><span><strong>Open Saturdays at Hawthorne.</strong> Free monthly days at Archer&apos;s base from April 2027: watch it fly, sit in the cabin, meet the pilot and engineers. Neighbours get the first Saturday.</span></li>
+                <li><b>Before</b><span><strong>Open Saturdays at Hawthorne.</strong> Free monthly days at Archer&apos;s base from April 2027: watch it fly, sit in the cabin, meet the pilot and engineers. Neighbors get the first Saturday.</span></li>
                 <li><b>During</b><span><strong>The Flight Board at L.A. LIVE.</strong> A departures-style board in the fan zone showing every real Midnight flight for Team USA, NBC and LA28, with a cabin to step into. If flights slip, it shows certification progress instead.</span></li>
                 <li><b>After</b><span><strong>Your Next Flight.</strong> The board moves to people&apos;s phones: explore planned LA routes and join the waitlist for a first ride.</span></li>
               </ol>
@@ -92,7 +107,18 @@ export default function Archer() {
         </div>
       </section>
 
-      <div className="wrap next"><Link href="/reborn"><span><small>Next project</small><b>Reborn by LV</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
+      <section id="archer-deck" className="deck-section">
+        <div className="wrap">
+          <h2>The pitch deck</h2>
+          <div className="deck">
+            {SLIDES.map(([n, alt]) => (
+              <ZoomImage key={n} className="reveal" src={`/img/archer/slide-${n}.jpg`} alt={alt} loading="lazy" width={1440} height={810} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <div className="wrap next"><Link href="/lenovo"><span><small>Next project</small><b>Lenovo Yoga</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
   );
 }
