@@ -79,6 +79,8 @@ export default function Lenovo() {
       </section>
 
 
+      <div className="wrap learn"><p><span>What I&apos;d repeat</span>Design the path backward from what people leave with. Once we knew students should walk away with a finished piece with feedback and a career network connection, the steps required to get there became clear.</p></div>
+
       <div className="wrap next"><Link href="/channels"><span><small>Next project</small><b>Audience lab</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
   );
