@@ -592,6 +592,5 @@
   /* Project intros: a heading, and the sticky column held in the middle of the screen */
   .story-title { margin: 0; font-size: clamp(40px, 3.6vw, 56px); line-height: .92; }
   .fluo-stage .story-title { font-family: var(--display); font-weight: 400; color: var(--f-ink); }
-  .story-text:has(> .story-title) { top: calc(env(safe-area-inset-top, 0px) + 53px); min-height: calc(100svh - 53px); align-content: center; padding-block: 24px; }
-  @media (max-width: 920px) { .story-text:has(> .story-title) { min-height: 0; padding-block: 0; } }
+  .story-text:has(> .story-title) { top: max(calc(env(safe-area-inset-top, 0px) + 77px), calc((100svh + 53px - var(--st-h, 0px)) / 2)); }
 }

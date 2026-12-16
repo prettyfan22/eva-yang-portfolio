@@ -3,6 +3,7 @@ import { Archivo, Bebas_Neue, DM_Sans } from "next/font/google";
 import { SiteNav } from "@/components/site-nav";
 import { Band } from "@/components/band";
 import { Reveals } from "@/components/reveals";
+import { StoryCenter } from "@/components/story-center";
 import "./globals.css";
 
 // Bebas Neue for headlines and figures, Archivo for text, DM Sans inside the Fluo case study
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {children}
         <Band />
         <Reveals />
+        <StoryCenter />
       </body>
     </html>
   );
