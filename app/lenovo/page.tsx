@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CaseBrief } from "@/components/case-brief";
 import { ZoomImage } from "@/components/zoom-image";
 
 export const metadata: Metadata = { title: "Lenovo Yoga: Make It Visible", description: "A campus community campaign that makes Lenovo Yoga the device students use to turn rough ideas into work they can show." };
@@ -17,17 +16,10 @@ export default function Lenovo() {
             <div><dt>Context</dt><dd>Lenovo Yoga campus community challenge · GSBA 528 Marketing Management</dd></div>
             <div><dt>My role</dt><dd>The growth strategy: The Builder&apos;s Path, for the Yoga 9i 2-in-1</dd></div>
             <div><dt>Timeline</dt><dd>Fall 2026 · Team 10 · seven people</dd></div>
+            <div><dt>Goal</dt><dd>A campus community that makes Lenovo Yoga part of how these students build, and lifts purchase intent along the way.</dd></div>
             <div><dt>Tools &amp; methods</dt><dd>Audience insight, community design, KPI scorecard, ChatGPT for post mockups</dd></div>
-            <div className="span2"><dt>Deliverables</dt><dd>Campaign plan: target and insight, The Builder&apos;s Room community, a launch event, five grassroots tactics, three social posts, the growth program and five KPIs</dd></div>
+            <div><dt>Deliverables</dt><dd>Campaign plan: target and insight, The Builder&apos;s Room community, a launch event, five grassroots tactics, three social posts, the growth program and five KPIs</dd></div>
           </dl>
-          <CaseBrief
-            challenge="Business, communication and engineering students have strong ideas but were never taught design, so their work looks weaker than their thinking. Lenovo Yoga wasn’t part of that story."
-            goal="A campus community that makes Lenovo Yoga part of how these students build, and lifts purchase intent along the way."
-            strategy="Help, not ads: The Builder’s Room, where students bring a real project, get coached and leave with something they’re proud to show."
-            execution="I owned the growth strategy: The Builder’s Path, a semester-long program that takes a student from a 10-second test of their idea to a pitch in front of Lenovo’s marketers."
-            results="Proposed: 70 finished projects, 70% of members reporting higher confidence, and 20% more students likely to buy a Yoga by the Showcase."
-            takeaway="A brand earns its place in a community by helping people make progress on something they already care about."
-          />
         </div>
       </header>
 
@@ -84,6 +76,8 @@ export default function Lenovo() {
           </div>
         </div>
       </section>
+
+      <div className="wrap takeaway"><p><span>Takeaway</span>A brand earns its place in a community by helping people make progress on something they already care about.</p></div>
 
       <div className="wrap next"><Link href="/channels"><span><small>Next project</small><b>Audience lab</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

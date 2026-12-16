@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CaseBrief } from "@/components/case-brief";
 import { ZoomImage } from "@/components/zoom-image";
 
 export const metadata: Metadata = { title: "Reborn by Louis Vuitton", description: "A boardroom pitch to turn empty Louis Vuitton fragrance bottles into made-to-order candles, and lapsed clients into returning ones." };
@@ -25,15 +24,7 @@ export default function Reborn() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Reborn by Louis Vuitton</h1>
           <p className="lede">A boardroom pitch to turn the fragrance bottles clients have moved on from into made-to-order candles, and lapsed clients into returning ones.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Boardroom pitch to the LVMH board · GSBA 542</dd></div><div><dt>My role</dt><dd>Solo: concept, research, deck, script and delivery</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · five minutes</dd></div><div><dt>Tools &amp; methods</dt><dd>Consumer research, revenue projections, regulation scan (France’s AGEC law)</dd></div><div className="span2"><dt>Deliverables</dt><dd>A 13-slide board deck, a script and a five-minute pitch delivered in role</dd></div></dl>
-          <CaseBrief
-            challenge="Clients finish or tire of a fragrance and resell the bottle online. That value, and that client, never come back to Louis Vuitton."
-            goal="Bring lapsed fragrance clients back into the boutique, ahead of France’s AGEC anti-waste law."
-            strategy="Give the bottle a second life: the client’s own scent poured into a made-to-order Marc Newson candle, from $159."
-            execution="Everything, solo: the concept, consumer research, deck, script and a five-minute delivery as LV’s product marketing manager."
-            results="A $300K ask for a six-month New York pilot, scaling to 15 boutiques by year five (my projections)."
-            takeaway="A personal story makes a board pitch land. My own resold bottle made the lost value concrete in one sentence."
-          />
+          <dl className="meta"><div><dt>Context</dt><dd>Boardroom pitch to the LVMH board · GSBA 542</dd></div><div><dt>My role</dt><dd>Solo: concept, research, deck, script and delivery</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · five minutes</dd></div><div><dt>Goal</dt><dd>Bring lapsed fragrance clients back into the boutique, ahead of France&apos;s AGEC anti-waste law.</dd></div><div><dt>Tools &amp; methods</dt><dd>Consumer research, revenue projections, regulation scan (France’s AGEC law)</dd></div><div><dt>Deliverables</dt><dd>A 13-slide board deck, a script and a five-minute pitch delivered in role</dd></div></dl>
         </div>
       </header>
 
@@ -58,6 +49,8 @@ export default function Reborn() {
           </div>
         </div>
       </section>
+
+      <div className="wrap takeaway"><p><span>Takeaway</span>A personal story makes a board pitch land. My own resold bottle made the lost value concrete in one sentence.</p></div>
 
       <div className="wrap next"><Link href="/channels"><span><small>Next project</small><b>Audience lab</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

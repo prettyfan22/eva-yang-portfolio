@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CaseBrief } from "@/components/case-brief";
 import { ZoomImage } from "@/components/zoom-image";
 
 const SLIDES: [string, string][] = [
@@ -27,15 +26,7 @@ export default function Archer() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Meet Me at Midnight</h1>
           <p className="lede">An integrated marketing plan for Archer Aviation that uses the LA28 Games to turn an unfamiliar air taxi into something Angelenos understand, trust and want to ride.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Archer Aviation client brief · GSBA 528 Marketing Management</dd></div><div><dt>My role</dt><dd>Company and market analysis, SWOT, the pitch&apos;s hook and insight</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Team 10</dd></div><div><dt>Tools &amp; methods</dt><dd>SWOT, competitor mapping, personas, PESO media plan, Canva</dd></div><div className="span2"><dt>Deliverables</dt><dd>A written integrated strategic marketing plan, an 11-slide pitch deck and a pitch video</dd></div></dl>
-          <CaseBrief
-            challenge="Archer is LA28’s official air taxi, but most people have never seen one and picture a loud, risky helicopter."
-            goal="Angelenos who understand, trust and want to ride Midnight before, during and after the Games."
-            strategy="Experiences before ads: let people see it fly, hear how quiet it is and sit inside before anyone asks them to book."
-            execution="Our company and market analysis, the SWOT, and the hook and human insight that open the pitch."
-            results="Proposed targets: +20 pts who can explain Midnight, +15 pts who’d feel safe riding, 50K waitlist sign-ups, on an $8M budget."
-            takeaway="With new technology, familiarity comes before persuasion. People have to meet the product before an ad can work."
-          />
+          <dl className="meta"><div><dt>Context</dt><dd>Archer Aviation client brief · GSBA 528 Marketing Management</dd></div><div><dt>My role</dt><dd>Company and market analysis, SWOT, the pitch&apos;s hook and insight</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Team 10</dd></div><div><dt>Goal</dt><dd>Angelenos who understand, trust and want to ride Midnight before, during and after the Games.</dd></div><div><dt>Tools &amp; methods</dt><dd>SWOT, competitor mapping, personas, PESO media plan, Canva</dd></div><div><dt>Deliverables</dt><dd>A written integrated strategic marketing plan, an 11-slide pitch deck and a pitch video</dd></div></dl>
         </div>
       </header>
 
@@ -118,6 +109,8 @@ export default function Archer() {
           </div>
         </div>
       </section>
+
+      <div className="wrap takeaway"><p><span>Takeaway</span>With new technology, familiarity comes before persuasion. People have to meet the product before an ad can work.</p></div>
 
       <div className="wrap next"><Link href="/lenovo"><span><small>Next project</small><b>Lenovo Yoga</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

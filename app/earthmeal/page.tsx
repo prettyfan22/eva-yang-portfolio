@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CaseBrief } from "@/components/case-brief";
 import { ZoomImage } from "@/components/zoom-image";
 
 export const metadata: Metadata = { title: "Earthmeal Earth Day", description: "An Earth Day event and social campaign that turns a sunrise breakfast on campus into first orders for an early-stage oat brand." };
@@ -13,15 +12,7 @@ export default function Earthmeal() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Grab Some Earth</h1>
           <p className="lede">An Earth Day event and social campaign for Earthmeal, a founder-led superfood oat brand, built to turn one sunrise breakfast on campus into first orders.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Earthmeal brief with the founder · GSBA 528 Marketing Management</dd></div><div><dt>My role</dt><dd>The live social plan for Earth Day itself</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · team of six · $5,000 budget</dd></div><div><dt>Tools &amp; methods</dt><dd>Content calendar, live Stories and TikTok LIVE, UGC prompt, live counters</dd></div><div className="span2"><dt>Deliverables</dt><dd>Event plan, a three-phase social campaign, my live-day content plan with sample posts, and a measurement plan</dd></div></dl>
-          <CaseBrief
-            challenge="An early-stage, founder-led oat brand with $5,000. Awareness alone wouldn’t pay off."
-            goal="100 new customers by May 6, each starting with a first 5-pack order."
-            strategy="Build every touchpoint around that first order: an Earth Day sunrise breakfast where each moment pairs with a number we measured."
-            execution="The live social plan for Earth Day itself, from the 6:30 setup Story to the evening highlight Reel, plus the UGC prompt."
-            results="Proposed: 100 new customers, 20% off a first 5-pack, and 80% of event waste kept out of landfill."
-            takeaway="On a small budget, design every moment around one conversion, and measure it live so the recap writes itself."
-          />
+          <dl className="meta"><div><dt>Context</dt><dd>Earthmeal brief with the founder · GSBA 528 Marketing Management</dd></div><div><dt>My role</dt><dd>The live social plan for Earth Day itself</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · team of six · $5,000 budget</dd></div><div><dt>Goal</dt><dd>100 new customers by May 6, each starting with a first 5-pack order.</dd></div><div><dt>Tools &amp; methods</dt><dd>Content calendar, live Stories and TikTok LIVE, UGC prompt, live counters</dd></div><div><dt>Deliverables</dt><dd>Event plan, a three-phase social campaign, my live-day content plan with sample posts, and a measurement plan</dd></div></dl>
         </div>
       </header>
 
@@ -86,6 +77,8 @@ export default function Earthmeal() {
           </div>
         </div>
       </section>
+
+      <div className="wrap takeaway"><p><span>Takeaway</span>On a small budget, design every moment around one conversion, and measure it live so the recap writes itself.</p></div>
 
       <div className="wrap next"><Link href="/airbnb"><span><small>Next project</small><b>Airbnb</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
