@@ -91,6 +91,7 @@ export function FluoStage() {
       <div className="wrap story">
         <div className="story-text">
           <Badge className="badge h-auto rounded-full border-0 bg-[var(--f-lime)] px-3.5 py-[7px] text-[13px] font-semibold text-[#10120e]">Semi-finalist</Badge>
+          <h2 className="story-title">Two weeks to launch.</h2>
           <p>Fluo is a money app for socially active college students. For the USC Marshall MS Marketing Case Competition, our team of five had <strong>two weeks</strong> to build its launch strategy: research, positioning, product, business model and go-to-market.</p>
           <p>We lost a lot of sleep, and complained about it in the group chat every night. We kept going anyway, and the plan made the semi-finals.</p>
           <p><strong>My part:</strong> the competitor and substitute analysis, the survey analysis that cross-tabbed international and domestic students, The Curator brand archetype and voice guide, and the hero line plus two messages for A/B testing.</p>

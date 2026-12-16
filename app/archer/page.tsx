@@ -42,6 +42,7 @@ export default function Archer() {
       <section id="archer">
         <div className="wrap story">
           <div className="story-text">
+            <h2 className="story-title">An air taxi nobody has met.</h2>
             <p>Archer is building Midnight, a piloted, all-electric air taxi, and it is the official air taxi provider of LA28. The brief: use the Games to turn a technology most people have never seen into a brand they understand, trust, want and remember.</p>
             <p>I wrote our company and market analysis, including the SWOT, and opened our pitch video with the hook and the human insight the whole campaign rests on.</p>
             <div className="stats">

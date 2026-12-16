@@ -28,6 +28,7 @@ export default function Nutea() {
       <section id="nutea">
         <div className="wrap story">
           <div className="story-text">
+            <h2 className="story-title">A tea shop that blended in.</h2>
             <p>Vancouver&apos;s tea market is crowded, and Nü Tea looked like everyone else. As its Marketing &amp; Branding Lead in 2025, I ran a brand audit and segmented its customers, then repositioned the shop around what set it apart: fresh, clean ingredients from trusted local suppliers.</p>
             <p>I briefed international designers on the new identity, built a seasonal promotion calendar from the segmentation, and ran bilingual campaigns on Instagram and Xiaohongshu for the key segments.</p>
             <div className="stats">

@@ -40,6 +40,7 @@ export default function Reborn() {
       <section id="reborn">
         <div className="wrap story">
           <div className="story-text">
+            <h2 className="story-title">A bottle that never came back.</h2>
             <p>I played Louis Vuitton&apos;s Product Marketing Manager for fragrance, pitching LVMH&apos;s board. The idea started with my own Imagination bottle: half empty on my desk for six months, then sold on Facebook Marketplace in a week. That sale never touched Louis Vuitton.</p>
             <p>Reborn brings the bottle back. An advisor invites the client in, they choose wax and finish, and artisans pour their scent into a Marc Newson ceramic candle. Every visit is another reason to walk back into the boutique.</p>
             <div className="stats">

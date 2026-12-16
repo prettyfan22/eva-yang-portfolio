@@ -27,6 +27,7 @@ export default function Airbnb() {
       <section id="airbnb">
         <div className="wrap story">
           <div className="story-text">
+            <h2 className="story-title">Leading the people who stayed.</h2>
             <p>In 2020 travel collapsed, and Airbnb cut about a quarter of its workforce and most of its performance marketing. Our talk asked the manager&apos;s question: your team has just read the announcement, and you&apos;re about to walk into the room. What do you say first?</p>
             <p>My section covered the people who stayed and everyone else the decision touched. Later I stepped into a short scene as a remaining employee asking the question every smaller team has: are four of us expected to do the work of six?</p>
             <div className="stats">

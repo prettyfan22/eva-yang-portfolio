@@ -28,6 +28,7 @@ export default function Earthmeal() {
       <section id="earthmeal">
         <div className="wrap story">
           <div className="story-text">
+            <h2 className="story-title">One morning, one first order.</h2>
             <p>Earthmeal makes plant-based overnight oats that taste like dessert. With $5,000 and an early-stage brand, awareness alone wouldn&apos;t pay off, so we built every touchpoint around one goal: a first 5-pack order.</p>
             <p>Our event is a slow sunrise breakfast for USC grad students on Earth Day, April 22, 2027: a plogging run, a tasting flight, a planting bar and the founder&apos;s talk. I planned how the morning plays out on social, from the first Story at setup to the evening highlight Reel.</p>
             <div className="stats">

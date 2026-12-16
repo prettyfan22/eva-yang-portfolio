@@ -34,6 +34,7 @@ export default function Lenovo() {
       <section id="lenovo">
         <div className="wrap story">
           <div className="story-text">
+            <h2 className="story-title">Big ideas, no design training.</h2>
             <p>We targeted USC students who have to make pitch decks, portfolios and product mock-ups but aren&apos;t art majors. Art students already have their tools and loyalties; these students don&apos;t know what could help them, so Lenovo can be the first brand to show them.</p>
             <p>The community gives them what they lack: skills, time and feedback. My part was growth: how a first visit becomes a finished project, a professional connection and the confidence to pitch the next idea.</p>
             <div className="stats">

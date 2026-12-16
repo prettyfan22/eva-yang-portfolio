@@ -28,6 +28,7 @@ export default function Channels() {
       <section id="channels">
         <div className="wrap story">
           <div className="story-text">
+            <h2 className="story-title">My own audience lab.</h2>
             <p>Since 2020 I&apos;ve run bilingual channels on Douyin and Xiaohongshu as Eva爱喝美式, and I use them as a lab. Each post tests a hook, a format or a segment, and the analytics show what earns attention with Gen Z audiences in China and North America.</p>
             <p>Relatable student stories travel furthest on Douyin, where one video passed 12 million views. On Xiaohongshu, practical city guides and restaurant reviews get saved and shared, and that audience has brought in 20+ brand collaborations, run end to end.</p>
             <div className="stats">
