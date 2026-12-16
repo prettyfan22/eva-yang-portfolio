@@ -10,7 +10,7 @@ export default function Airbnb() {
         <div className="wrap">
           <Link className="back" href="/#work">← All work</Link>
           <h1>Cutting budgets, not trust</h1>
-          <p className="lede">How a marketing manager explains layoffs and budget cuts without losing the team, built on Airbnb&apos;s 2020 decisions during COVID-19.</p>
+          <p className="lede">What a team hears first matters most: what&apos;s decided, what&apos;s still uncertain, and when they&apos;ll hear more.</p>
           <dl className="meta"><div><dt>Context</dt><dd>Team presentation · GSBA 542 Communication for Management</dd></div><div><dt>My role</dt><dd>Rebuilding morale and stakeholder trust; the retained employee in our live scene</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Group 6 · nine minutes</dd></div><div><dt>Goal</dt><dd>Show how a manager explains cuts to their team without losing them.</dd></div><div><dt>Tools &amp; methods</dt><dd>Stakeholder mapping, crisis communication, role play</dd></div><div><dt>Deliverables</dt><dd>A nine-minute team presentation with a live scene</dd></div></dl>
         </div>
       </header>
@@ -62,7 +62,6 @@ export default function Airbnb() {
         </div>
       </section>
 
-      <div className="wrap takeaway"><p><span>Takeaway</span>What a team hears first matters most: what&apos;s decided, what&apos;s still uncertain, and when they&apos;ll hear more.</p></div>
 
       <div className="wrap next"><Link href="/research"><span><small>Next project</small><b>Passing the torch</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

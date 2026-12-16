@@ -11,7 +11,7 @@ export default function Lenovo() {
         <div className="wrap">
           <Link className="back" href="/#work">← All work</Link>
           <h1>Make It Visible</h1>
-          <p className="lede">A campus community campaign for Lenovo Yoga that helps students outside the arts turn rough ideas into work they can show, and makes the Yoga the device they do it on.</p>
+          <p className="lede">A brand earns its place in a community by helping people make progress on something they already care about.</p>
           <dl className="meta">
             <div><dt>Context</dt><dd>Lenovo Yoga campus community challenge · GSBA 528 Marketing Management</dd></div>
             <div><dt>My role</dt><dd>The growth strategy: The Builder&apos;s Path, for the Yoga 9i 2-in-1</dd></div>
@@ -78,7 +78,6 @@ export default function Lenovo() {
         </div>
       </section>
 
-      <div className="wrap takeaway"><p><span>Takeaway</span>A brand earns its place in a community by helping people make progress on something they already care about.</p></div>
 
       <div className="wrap next"><Link href="/channels"><span><small>Next project</small><b>Audience lab</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

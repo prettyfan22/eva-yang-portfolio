@@ -11,7 +11,7 @@ export default function Channels() {
         <div className="wrap">
           <Link className="back" href="/#work">← All work</Link>
           <h1>Audience lab</h1>
-          <p className="lede">Testing what audiences respond to, on my own bilingual channels.</p>
+          <p className="lede">Relatable stories travel on Douyin; useful guides get saved on Xiaohongshu. Same creator, different job on each platform.</p>
           <dl className="meta"><div><dt>Context</dt><dd>My own bilingual channels, Eva爱喝美式 · personal project</dd></div><div><dt>My role</dt><dd>Creator &amp; strategist</dd></div><div><dt>Timeline</dt><dd>2020 – now</dd></div><div><dt>Goal</dt><dd>Grow a bilingual audience that brands want to work with.</dd></div><div><dt>Tools &amp; methods</dt><dd>Douyin and Xiaohongshu, platform analytics, creative briefs, affiliate codes</dd></div><div><dt>Deliverables</dt><dd>Short videos and posts in English and Chinese, and 20+ brand collaborations from brief to publishing</dd></div></dl>
         </div>
       </header>
@@ -44,7 +44,6 @@ export default function Channels() {
         </div>
       </section>
 
-      <div className="wrap takeaway"><p><span>Takeaway</span>Relatable stories travel on Douyin; useful guides get saved on Xiaohongshu. Same creator, different job on each platform.</p></div>
 
       <div className="wrap next"><Link href="/fluo"><span><small>Next project</small><b>Fluo</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

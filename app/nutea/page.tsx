@@ -11,7 +11,7 @@ export default function Nutea() {
         <div className="wrap">
           <Link className="back" href="/#work">← All work</Link>
           <h1>Repositioning Nü Tea</h1>
-          <p className="lede">Turning a neighborhood tea shop that looked like everyone else into the one known for fresh, local ingredients.</p>
+          <p className="lede">A new look only pays off when the promotions follow the customer segments. The seasonal calendar is what moved sales 18%.</p>
           <dl className="meta"><div><dt>Context</dt><dd>Independent tea shop in Vancouver’s crowded tea market</dd></div><div><dt>My role</dt><dd>Marketing &amp; Branding Lead</dd></div><div><dt>Timeline</dt><dd>May – Aug 2025</dd></div><div><dt>Goal</dt><dd>Give customers a clear reason to choose Nü Tea, and grow sales.</dd></div><div><dt>Tools &amp; methods</dt><dd>Brand audit, customer segmentation, promotion calendar, Instagram and Xiaohongshu</dd></div><div><dt>Deliverables</dt><dd>Repositioning and an identity brief, a new menu and loyalty card made with the designers, a seasonal promotion calendar and bilingual social campaigns</dd></div></dl>
         </div>
       </header>
@@ -46,7 +46,6 @@ export default function Nutea() {
         </div>
       </section>
 
-      <div className="wrap takeaway"><p><span>Takeaway</span>A new look only pays off when the promotions follow the segments. The seasonal calendar is what moved sales.</p></div>
 
       <div className="wrap next"><Link href="/archer"><span><small>Next project</small><b>Archer Aviation</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

@@ -23,7 +23,7 @@ export default function Reborn() {
         <div className="wrap">
           <Link className="back" href="/#work">← All work</Link>
           <h1>Reborn by Louis Vuitton</h1>
-          <p className="lede">A boardroom pitch to turn the fragrance bottles clients have moved on from into made-to-order candles, and lapsed clients into returning ones.</p>
+          <p className="lede">A personal story makes a board pitch land. My own resold bottle made the lost value concrete in one sentence.</p>
           <dl className="meta"><div><dt>Context</dt><dd>Boardroom pitch to the LVMH board · GSBA 542</dd></div><div><dt>My role</dt><dd>Solo: concept, research, deck, script and delivery</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · five minutes</dd></div><div><dt>Goal</dt><dd>Bring lapsed fragrance clients back into the boutique, ahead of France&apos;s AGEC anti-waste law.</dd></div><div><dt>Tools &amp; methods</dt><dd>Consumer research, revenue projections, regulation scan (France’s AGEC law)</dd></div><div><dt>Deliverables</dt><dd>A 13-slide board deck, a script and a five-minute pitch delivered in role</dd></div></dl>
         </div>
       </header>
@@ -50,7 +50,6 @@ export default function Reborn() {
         </div>
       </section>
 
-      <div className="wrap takeaway"><p><span>Takeaway</span>A personal story makes a board pitch land. My own resold bottle made the lost value concrete in one sentence.</p></div>
 
       <div className="wrap next"><Link href="/channels"><span><small>Next project</small><b>Audience lab</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

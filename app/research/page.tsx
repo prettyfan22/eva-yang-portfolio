@@ -10,7 +10,7 @@ export default function Research() {
         <div className="wrap">
           <Link className="back" href="/#work">← All work</Link>
           <h1>Passing the torch</h1>
-          <p className="lede">How small businesses pass the torch: a grounded-theory study of family business succession.</p>
+          <p className="lede">Automate the slow parts of research so the team&apos;s time goes to what needs people: making sense of 30+ small-business interviews.</p>
           <dl className="meta"><div><dt>Context</dt><dd>Family business succession study · UBC Sauder School of Business</dd></div><div><dt>My role</dt><dd>Business Research Assistant</dd></div><div><dt>Timeline</dt><dd>Oct 2025 – now</dd></div><div><dt>Goal</dt><dd>A grounded-theory account of succession, written up as teaching cases.</dd></div><div><dt>Tools &amp; methods</dt><dd>In-depth interviews, AI transcription pipeline, AI-assisted qualitative coding, grounded theory</dd></div><div><dt>Deliverables</dt><dd>20+ hours of interview data, 500+ qualitative codes, and two teaching cases in progress</dd></div></dl>
         </div>
       </header>
@@ -31,7 +31,6 @@ export default function Research() {
         </div>
       </section>
 
-      <div className="wrap takeaway"><p><span>Takeaway</span>Automate the slow parts so the team&apos;s time goes to the part that needs people: making sense of the interviews.</p></div>
 
       <div className="wrap next"><Link href="/fluo"><span><small>Next project</small><b>Fluo</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

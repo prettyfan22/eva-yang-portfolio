@@ -11,7 +11,7 @@ export default function Earthmeal() {
         <div className="wrap">
           <Link className="back" href="/#work">← All work</Link>
           <h1>Grab Some Earth</h1>
-          <p className="lede">An Earth Day event and social campaign for Earthmeal, a founder-led superfood oat brand, built to turn one sunrise breakfast on campus into first orders.</p>
+          <p className="lede">On a small budget, design every moment around one conversion, and measure it live so the recap writes itself.</p>
           <dl className="meta"><div><dt>Context</dt><dd>Earthmeal brief with the founder · GSBA 528 Marketing Management</dd></div><div><dt>My role</dt><dd>The live social plan for Earth Day itself</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · team of six · $5,000 budget</dd></div><div><dt>Goal</dt><dd>100 new customers by May 6, each starting with a first 5-pack order.</dd></div><div><dt>Tools &amp; methods</dt><dd>Content calendar, live Stories and TikTok LIVE, UGC prompt, live counters</dd></div><div><dt>Deliverables</dt><dd>Event plan, a three-phase social campaign, my live-day content plan with sample posts, and a measurement plan</dd></div></dl>
         </div>
       </header>
@@ -78,7 +78,6 @@ export default function Earthmeal() {
         </div>
       </section>
 
-      <div className="wrap takeaway"><p><span>Takeaway</span>On a small budget, design every moment around one conversion, and measure it live so the recap writes itself.</p></div>
 
       <div className="wrap next"><Link href="/airbnb"><span><small>Next project</small><b>Airbnb</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
