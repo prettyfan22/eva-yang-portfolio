@@ -28,6 +28,7 @@ export default function Nutea() {
               <div><b>+1,300%</b><span>Social views</span></div>
               <div><b>+933%</b><span>Shares</span></div>
             </div>
+            <p className="note-l">Monthly figures, compared with the average month before I joined in May 2025.</p>
             <a className="link-more" href="https://www.instagram.com/nutea_kerrisdale/" target="_blank" rel="noopener">See Nü Tea on Instagram ↗</a>
           </div>
           <div className="story-media">

@@ -106,11 +106,11 @@ export function FluoStage() {
         <div className="story-media">
           <div className="chapter" id="f-research">
             <h4>Students want help paying for the fun.</h4>
-            <div className="sample"><span><b>14</b> in-depth interviews</span><span><b>99</b> survey responses</span></div>
+            <div className="sample"><span><b>14</b> in-depth interviews</span><span><b>68</b> usable survey responses</span></div>
             <div className="big-stats">
-              <div className="card"><CountUp to={72} suffix="%" /><span>can&apos;t see where their money goes</span></div>
+              <div className="card"><CountUp to={84} suffix="%" /><span>track spending in their bank app</span></div>
               <div className="card"><CountUp to={9} suffix="%" /><span>use a budgeting app</span></div>
-              <div className="card"><CountUp to={85} suffix="%" /><span>would try Fluo to spend smarter or earn rewards</span></div>
+              <div className="card"><CountUp to={72} suffix="%" /><span>would try Fluo to spend smarter or earn rewards</span></div>
             </div>
             <p className="note">Budgeting apps ask students to cut back. What students wanted was permission: to know what they could spend this weekend without guilt.</p>
           </div>
@@ -205,7 +205,7 @@ export function FluoStage() {
           </div>
 
           <div className="chapter" id="f-launch">
-            <h4>Launch at USC this December. Small commitments first.</h4>
+            <h4>The launch plan: start at USC, with small commitments first.</h4>
             <div className="card ask">
               <div><b>100</b><p><strong>Founding members</strong><span>Club leaders, Greek life, international student leaders, micro-creators</span></p></div>
               <div><b>10</b><p><strong>Partner merchants</strong><span>Matcha, boba, bowls and studios near campus, 10% on Fluo sales</span></p></div>

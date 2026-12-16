@@ -12,7 +12,7 @@ export default function Home() {
             <div>
               <h1>Eva Yang</h1>
               <p className="hook">Anyone can do marketing. Few can prove it worked.</p>
-              <p className="lede">I&apos;m Eva, an analytical digital marketing strategist. I placed second for an LA28 integrated marketing plan presented to Archer Aviation, reached the semi-finals of the USC Marshall MSMKT Case Competition with Fluo, and have spent 5+ years building audiences on Xiaohongshu and Douyin. <strong>I find where your business belongs in its market and back it with evidence.</strong></p>
+              <p className="lede">I&apos;m Eva, an analytical digital marketing strategist. I placed second for an LA28 integrated marketing plan presented to Archer Aviation, reached the semi-finals of the USC Marshall MSMKT Case Competition with Fluo, and have spent six years building audiences on Xiaohongshu and Douyin. <strong>I find where your business belongs in its market and back it with evidence.</strong></p>
               <div className="hero-actions">
                 <a className="cta solid" href={RESUME} target="_blank" rel="noopener">Download résumé</a>
                 <a className="cta" href="#contact">Get in touch</a>

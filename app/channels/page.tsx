@@ -40,10 +40,13 @@ export default function Channels() {
               <ZoomImage style={{'--ar': '0.5858'} as React.CSSProperties} src="/img/rb-greek.jpg" alt="Xiaohongshu post: Greek skewers restaurant review" loading="lazy" width="444" height="758" />
               <ZoomImage style={{'--ar': '0.5914'} as React.CSSProperties} src="/img/rb-premiere.jpg" alt="Xiaohongshu post from a film premiere in Vancouver" loading="lazy" width="440" height="744" />
             </div>
+            <p className="note-l">The channel grid and the video&apos;s analytics screen were captured on different days, so the same video reads 12.3M in one and 12.4M in the other.</p>
           </div>
         </div>
       </section>
 
+
+      <div className="wrap learn"><p><span>What I learned</span>Pick one character and one format, then keep refining that single version until it sticks. The internet has to remember you before it cares where you&apos;re going.</p></div>
 
       <div className="wrap next"><Link href="/fluo"><span><small>Next project</small><b>Fluo</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>

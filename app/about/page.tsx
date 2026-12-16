@@ -13,7 +13,7 @@ export default function About() {
             <h1>Hello, I&apos;m Eva.</h1>
             <p className="lede">I work where research meets the market: finding out what customers actually want, deciding where a brand should stand, and building the plan that gets it there.</p>
             <p className="goals">I&apos;m interested in brand strategy and consumer insights, especially how customer research turns into positioning and launch decisions. I&apos;m looking for <strong>Summer 2027 internships in brand, product and digital marketing</strong>, and I graduate from USC Marshall in <strong>December 2027</strong>.</p>
-            <p>My background mixes science and business. I studied Food, Nutrition &amp; Health with a Commerce minor at UBC, advised product launches across four markets at Daiya Foods, and led a rebrand for a Vancouver tea shop. Five years of running bilingual channels on Xiaohongshu and Douyin taught me how audiences in North America and China decide what deserves their attention.</p>
+            <p>My background mixes science and business. I studied Food, Nutrition &amp; Health with a Commerce minor at UBC, advised product launches across four markets at Daiya Foods, and led a rebrand for a Vancouver tea shop. Six years of running bilingual channels on Xiaohongshu and Douyin taught me how audiences in North America and China decide what deserves their attention.</p>
           </div>
           <figure><img src="/img/contact.jpg" alt="Eva Yang holding a bouquet against a sunlit wall" width="768" height="1024" /></figure>
         </div>
