@@ -19,6 +19,8 @@ export default function Fluo() {
       <FluoStage />
 
 
+      <div className="wrap learn"><p><span>Next time</span>Let the interviews shape the survey. Some of our questions came from our own hypotheses and led nowhere. I&apos;d build the survey from what the 14 interviews revealed, reach students outside our program and aim for 200+ responses, so the data holds up.</p></div>
+
       <div className="wrap next"><Link href="/nutea"><span><small>Next project</small><b>Nü Tea</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
   );

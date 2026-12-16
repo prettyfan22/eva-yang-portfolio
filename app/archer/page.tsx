@@ -122,6 +122,8 @@ export default function Archer() {
       </section>
 
 
+      <div className="wrap learn"><p><span>What I&apos;d repeat</span>Start from the client&apos;s biggest worry. Archer&apos;s was trust, so we researched it first, tested whether the concern held up, and built every activation to answer it, while keeping the ideas ambitious but buildable.</p></div>
+
       <div className="wrap next"><Link href="/lenovo"><span><small>Next project</small><b>Lenovo Yoga</b></span><span className="arrow" aria-hidden="true">→</span></Link></div>
     </>
   );
