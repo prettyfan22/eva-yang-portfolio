@@ -27,16 +27,17 @@ export default function Archer() {
           <Link className="back" href="/#work">← All work</Link>
           <h1>Meet Me at Midnight</h1>
           <p className="lede">With new technology, familiarity comes before persuasion. People have to meet the product before an ad can work.</p>
-          <dl className="meta"><div><dt>Context</dt><dd>Archer Aviation client brief · GSBA 528 Marketing Management</dd></div><div><dt>My role</dt><dd>Company and market analysis, SWOT, the pitch&apos;s hook and insight</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Team 10</dd></div><div><dt>Goal</dt><dd>Angelenos who understand, trust and want to ride Midnight before, during and after the Games.</dd></div><div><dt>Tools &amp; methods</dt><dd>SWOT, competitor mapping, personas, PESO media plan, Canva</dd></div><div><dt>Deliverables</dt><dd>A written integrated strategic marketing plan, an 11-slide pitch deck and a pitch video</dd></div></dl>
+          <dl className="meta"><div><dt>Context</dt><dd>Archer Aviation client brief · GSBA 528 Marketing Management · 2nd place</dd></div><div><dt>My role</dt><dd>Company and market analysis, SWOT, the pitch&apos;s hook and insight</dd></div><div><dt>Timeline</dt><dd>Fall 2026 · Team 10</dd></div><div><dt>Goal</dt><dd>Angelenos who understand, trust and want to ride Midnight before, during and after the Games.</dd></div><div><dt>Tools &amp; methods</dt><dd>SWOT, competitor mapping, personas, PESO media plan (paid, earned, shared and owned), Canva</dd></div><div><dt>Deliverables</dt><dd>A written integrated strategic marketing plan, an 11-slide pitch deck and a pitch video</dd></div></dl>
         </div>
       </header>
 
       <section id="archer">
         <div className="wrap story">
           <div className="story-text">
+            <span className="badge">2nd place</span>
             <h2 className="story-title">An air taxi nobody has met.</h2>
             <p>Archer is building Midnight, a piloted, all-electric air taxi, and it is the official air taxi provider of LA28. The brief: use the Games to turn a technology most people have never seen into a brand they understand, trust, want and remember.</p>
-            <p>I wrote our company and market analysis, including the SWOT, and opened our pitch video with the hook and the human insight the whole campaign rests on.</p>
+            <p>I wrote our company and market analysis, including the SWOT, and opened our pitch video with the hook and the human insight the whole campaign rests on. Our plan placed second.</p>
             <div className="stats">
               <div><b>58%</b><span>of US flyers want to try an air taxi; most can&apos;t say what one is</span></div>
               <div><b>87 hrs</b><span>a year each LA driver loses to traffic</span></div>

@@ -12,7 +12,7 @@ export default function Home() {
             <div>
               <h1>Eva Yang</h1>
               <p className="hook">Anyone can do marketing. Few can prove it worked.</p>
-              <p className="lede">I&apos;m Eva, an analytical digital marketing strategist. I placed second for an LA28 integrated marketing plan presented to Archer Aviation, reached the semi-finals of the Fluo case competition, and have spent 5+ years building audiences on Xiaohongshu and Douyin. <strong>I find where your business belongs in its market and back it with evidence.</strong></p>
+              <p className="lede">I&apos;m Eva, an analytical digital marketing strategist. I placed second for an LA28 integrated marketing plan presented to Archer Aviation, reached the semi-finals of the USC Marshall MSMKT Case Competition with Fluo, and have spent 5+ years building audiences on Xiaohongshu and Douyin. <strong>I find where your business belongs in its market and back it with evidence.</strong></p>
               <div className="hero-actions">
                 <a className="cta solid" href={RESUME} target="_blank" rel="noopener">Download résumé</a>
                 <a className="cta" href="#contact">Get in touch</a>
@@ -26,7 +26,7 @@ export default function Home() {
             <div><b>Semi-finalist</b><span>USC Marshall MSMKT Case Competition, Fluo</span></div>
             <div><b>+18%</b><span>Sales growth from a seasonal strategy at Nü Tea</span></div>
             <div><b>30+</b><span>Small businesses interviewed for UBC Sauder research</span></div>
-            <div><b>12M+</b><span>Views across my own bilingual social channels</span></div>
+            <div><b>12M+</b><span>Views on one of my Douyin videos</span></div>
           </div>
         </div>
       </header>
@@ -45,7 +45,7 @@ export default function Home() {
             <Tile href="/nutea" title="Nü Tea" tags="Brand audit · Segmentation · Repositioning · Promotions" artClass="logo-art nutea-art">
               <img src="/img/logo-nutea-light.png" alt="" width="1000" height="305" />
             </Tile>
-            <Tile href="/archer" title="Archer Aviation" tags="Integrated marketing plan · LA28 · Market analysis" artClass="logo-art archer-art">
+            <Tile href="/archer" title="Archer Aviation" tags="Integrated marketing plan · LA28 · Market analysis" flag="2nd place" artClass="logo-art archer-art">
               <img src="/img/logo-archer.svg" alt="" width="180" height="44" />
             </Tile>
             <Tile href="/lenovo" title="Lenovo Yoga" tags="Campus community · Growth strategy · Social campaign" artClass="logo-art lenovo-art">
