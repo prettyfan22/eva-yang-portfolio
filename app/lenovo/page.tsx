@@ -52,12 +52,13 @@ export default function Lenovo() {
             </div>
             <div className="chapter-l reveal">
               <h4>My part: The Builder&apos;s Path.</h4>
-              <p className="bigq">Lenovo helps students grow by giving them real practice turning ideas into work <em>stakeholders say yes to</em>, on one device built for every stage.</p>
+              <p className="bigq">I designed the growth program: a semester-long path that takes students from a rough idea to work <em>stakeholders say yes to</em>, all on the Yoga 9i 2-in-1.</p>
               <ol className="timeline-l">
-                <li><b>Try it</b><span>At the launch event and the Stranger Test booth, students find out whether their idea lands in 10 seconds.</span></li>
+                <li><b>Try it</b><span>At the launch event and the Stranger Test booth, students find out in 10 seconds whether their idea lands.</span></li>
                 <li><b>Learn it</b><span>Coaching sessions in The Builder&apos;s Room help them sketch, structure and design the idea on the Yoga 9i 2-in-1.</span></li>
                 <li><b>Prove it</b><span>In the case competition, teams borrow a Yoga, work with Lenovo&apos;s marketing team as a real stakeholder and pitch in tent mode for direct feedback.</span></li>
               </ol>
+              <p className="pgrid-lead">Students leave the Lenovo experience with:</p>
               <div className="pgrid">
                 <div className="pcard"><h5>A finished piece</h5><p>A portfolio project students can use in recruiting.</p></div>
                 <div className="pcard"><h5>Real feedback</h5><p>Notes from an industry stakeholder, not just classmates.</p></div>

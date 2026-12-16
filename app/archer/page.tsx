@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ZoomImage } from "@/components/zoom-image";
@@ -50,19 +51,22 @@ export default function Archer() {
             </div>
             <div className="chapter-l reveal">
               <h4>The big idea: an invitation, not an ad.</h4>
-              <div className="pcard feature">
-                <h5>Meet Me at Midnight</h5>
-                <p className="tagline">Meet it before you ride it.</p>
-                <p>Before anyone is asked to ride, they see Midnight fly, hear how quiet it is and sit in the cabin next to the pilot. Every channel and activation does one job: get people to meet it.</p>
-                <ul className="chips"><li>See it fly</li><li>Hear how quiet</li><li>Sit inside</li></ul>
+              <div className="idea">
+                <div className="pcard feature">
+                  <h5>Meet Me at Midnight</h5>
+                  <p className="tagline">Meet it before you ride it.</p>
+                  <p>Before anyone is asked to ride, they see Midnight fly, hear how quiet it is and sit in the cabin next to the pilot. Every channel and activation does one job: get people to meet it.</p>
+                  <ul className="chips"><li>See it fly</li><li>Hear how quiet</li><li>Sit inside</li></ul>
+                </div>
+                <ZoomImage src="/img/archer/key-art.jpg" alt="Key art concept: an invitation reading You're invited, Meet Me at Midnight, meet it before you ride it, over a photo of Midnight aircraft (photo: Archer Aviation)" loading="lazy" width="524" height="614" />
               </div>
             </div>
             <div className="chapter-l reveal">
               <h4>Three people Archer has to win over.</h4>
               <div className="pgrid">
-                <div className="pcard"><h5>First riders</h5><p>Daniel, 44, Santa Monica. Values the time saved, but needs proof it&apos;s safe.</p></div>
-                <div className="pcard"><h5>Amplifiers</h5><p>Maya, 26, Silver Lake. Excited to share a new LA experience, unsure it&apos;s meant for people like her.</p></div>
-                <div className="pcard"><h5>Neighbors</h5><p>Hannah, 38, Van Nuys. Curious about the technology and how flights may affect her street.</p></div>
+                <div className="pcard persona"><img src="/img/archer/persona-daniel.jpg" alt="Illustrated portrait of Daniel, a man in his forties in glasses and a blazer" loading="lazy" width="240" height="194" /><h5>First riders</h5><p className="who">Daniel, 44, Santa Monica</p><blockquote>&ldquo;I&apos;d pay almost anything to skip the 405. But I&apos;m not getting into an aircraft until I know it&apos;s been properly tested.&rdquo;</blockquote><p>Values the time saved, but needs proof it&apos;s safe.</p></div>
+                <div className="pcard persona"><img src="/img/archer/persona-maya.jpg" alt="Illustrated portrait of Maya, a woman in her twenties with curly hair and a hoodie" loading="lazy" width="240" height="194" /><h5>Amplifiers</h5><p className="who">Maya, 26, Silver Lake</p><blockquote>&ldquo;If I could film a flight over LA, that&apos;s content for weeks. I just don&apos;t know if this is something people like me will ever actually ride.&rdquo;</blockquote><p>Excited to share a new LA experience, unsure it&apos;s meant for people like her.</p></div>
+                <div className="pcard persona"><img src="/img/archer/persona-hannah.jpg" alt="Illustrated portrait of Hannah, a woman in her thirties in a denim jacket" loading="lazy" width="240" height="194" /><h5>Neighbors</h5><p className="who">Hannah, 38, Van Nuys</p><blockquote>&ldquo;I&apos;m curious about the technology, but how will flights affect our neighborhood?&rdquo;</blockquote><p>Curious about the technology and how flights may affect her street.</p></div>
               </div>
             </div>
             <div className="chapter-l reveal">
@@ -72,6 +76,12 @@ export default function Archer() {
                 <li><b>During</b><span><strong>The Flight Board at L.A. LIVE.</strong> A departures-style board in the fan zone showing every real Midnight flight for Team USA, NBC and LA28, with a cabin to step into. If flights slip, it shows certification progress instead.</span></li>
                 <li><b>After</b><span><strong>Your Next Flight.</strong> The board moves to people&apos;s phones: explore planned LA routes and join the waitlist for a first ride.</span></li>
               </ol>
+              <div className="mocks">
+                <figure style={{'--ar': '0.803'} as React.CSSProperties}><ZoomImage src="/img/archer/open-saturdays.jpg" alt="Before: a proposed Instagram post from Archer announcing Open Saturdays at Hawthorne, first Saturday of every month, free, RSVP" loading="lazy" width="472" height="588" /><figcaption>Before · Open Saturdays post</figcaption></figure>
+                <figure style={{'--ar': '1.73'} as React.CSSProperties}><ZoomImage src="/img/archer/flight-board.jpg" alt="During: the Midnight Departures board at the L.A. LIVE fan zone, showing 12 minutes by Midnight vs 58 by road to SoFi and 128 flights completed" loading="lazy" width="697" height="403" /><figcaption>During · The Flight Board</figcaption></figure>
+                <figure style={{'--ar': '0.524'} as React.CSSProperties}><ZoomImage src="/img/archer/next-flight.jpg" alt="After: the Your Next Flight phone screen, choosing a planned LA route and signing up for service updates" loading="lazy" width="366" height="698" /><figcaption>After · Your Next Flight</figcaption></figure>
+              </div>
+              <p className="note-l">Concept mockups from our pitch deck. Proposed routes and partners, figures illustrative.</p>
             </div>
             <div className="chapter-l reveal">
               <h4>How we&apos;d know it worked.</h4>
